@@ -1,0 +1,2385 @@
+{
+ "_about": "Curated, audited term-to-ontology mappings (v2). Every OBO/QUDT ID was checked against the ontology releases; match types follow SKOS and the curator audit.",
+ "measured_species": {
+  "PM2.5": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000415",
+    "label": "fine respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000415",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:7000117",
+    "label": "exposure to fine respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ECTO_7000117",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   }
+  ],
+  "PM10": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000405",
+    "label": "respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000405",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:7000116",
+    "label": "exposure to respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ECTO_7000116",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   }
+  ],
+  "PM1": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000415",
+    "label": "fine respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000415",
+    "match": "broad"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:7000117",
+    "label": "exposure to fine respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ECTO_7000117",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   }
+  ],
+  "Ultrafine particles (UFP)": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000416",
+    "label": "ultrafine respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000416",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:7000118",
+    "label": "exposure to ultrafine respirable suspended particulate matter",
+    "link": "http://purl.obolibrary.org/obo/ECTO_7000118",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:ParticleNumberDensity",
+    "label": "Particle Number Density",
+    "link": "https://qudt.org/vocab/quantitykind/ParticleNumberDensity",
+    "match": "related"
+   }
+  ],
+  "Black carbon": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:82297",
+    "label": "carbon black",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:82297",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03000021",
+    "label": "soot",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03000021",
+    "match": "broad"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   },
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:33415",
+    "label": "elemental carbon",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:33415",
+    "match": "related"
+   }
+  ],
+  "Elemental carbon": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:33415",
+    "label": "elemental carbon",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:33415",
+    "match": "close"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   }
+  ],
+  "Organic carbon": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:04000013",
+    "label": "particulate organic carbon",
+    "link": "http://purl.obolibrary.org/obo/ENVO_04000013",
+    "match": "close"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:04000012",
+    "label": "particulate organic matter",
+    "link": "http://purl.obolibrary.org/obo/ENVO_04000012",
+    "match": "related"
+   }
+  ],
+  "Nitrate": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:17632",
+    "label": "nitrate",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:17632",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000185",
+    "label": "exposure to nitrate",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000185",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "943",
+    "label": "nitrate",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/943",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   }
+  ],
+  "Sulfate": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:16189",
+    "label": "sulfate",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:16189",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9002619",
+    "label": "exposure to sulfate",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9002619",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "1117",
+    "label": "sulfate",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/1117",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MassConcentration",
+    "label": "Mass Concentration",
+    "link": "https://qudt.org/vocab/quantitykind/MassConcentration",
+    "match": "related"
+   }
+  ],
+  "Nitrogen dioxide (NO2)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:33101",
+    "label": "nitrogen dioxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:33101",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000252",
+    "label": "exposure to nitrogen dioxide",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000252",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "3032552",
+    "label": "nitrogen dioxide",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/3032552",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   }
+  ],
+  "Nitrogen oxides (NOx)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:35196",
+    "label": "nitrogen oxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:35196",
+    "match": "broad"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   },
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:16480",
+    "label": "nitric oxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:16480",
+    "match": "narrow"
+   }
+  ],
+  "Ozone (O3)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:25812",
+    "label": "ozone",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:25812",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000052",
+    "label": "exposure to ozone",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000052",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "24823",
+    "label": "ozone",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/24823",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   }
+  ],
+  "Carbon monoxide (CO)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:17245",
+    "label": "carbon monoxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:17245",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0000207",
+    "label": "exposure to carbon monoxide",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0000207",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "281",
+    "label": "carbon monoxide",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/281",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   }
+  ],
+  "Carbon dioxide (CO2)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:16526",
+    "label": "carbon dioxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:16526",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000049",
+    "label": "exposure to carbon dioxide",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000049",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "280",
+    "label": "carbon dioxide",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/280",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   }
+  ],
+  "Sulfur dioxide (SO2)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:18422",
+    "label": "sulfur dioxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:18422",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000196",
+    "label": "exposure to sulfur dioxide",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000196",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "1119",
+    "label": "sulfur dioxide",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/1119",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   }
+  ],
+  "Volatile organic compounds (VOCs)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:134179",
+    "label": "volatile organic compound",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:134179",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9001621",
+    "label": "exposure to volatile organic compound",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9001621",
+    "match": "related"
+   }
+  ],
+  "Formaldehyde": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:16842",
+    "label": "formaldehyde",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:16842",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0000439",
+    "label": "exposure to formaldehyde",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0000439",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "712",
+    "label": "formaldehyde",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/712",
+    "match": "exact (verify CID)"
+   }
+  ],
+  "Benzene": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:16716",
+    "label": "benzene",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:16716",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000034",
+    "label": "exposure to benzene",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000034",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "241",
+    "label": "benzene",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/241",
+    "match": "exact (verify CID)"
+   }
+  ],
+  "Polycyclic aromatic hydrocarbons (PAHs)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:33848",
+    "label": "polycyclic arene",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:33848",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000433",
+    "label": "exposure to polycyclic arene",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000433",
+    "match": "related"
+   }
+  ],
+  "Ammonia (NH3)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:16134",
+    "label": "ammonia",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:16134",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9000031",
+    "label": "exposure to ammonia",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9000031",
+    "match": "related"
+   },
+   {
+    "ontology": "PubChem",
+    "id": "222",
+    "label": "ammonia",
+    "link": "https://pubchem.ncbi.nlm.nih.gov/compound/222",
+    "match": "exact (verify CID)"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   }
+  ],
+  "Pesticides": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:25944",
+    "label": "pesticide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:25944",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0000530",
+    "label": "exposure to pesticide",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0000530",
+    "match": "related"
+   }
+  ],
+  "Metals (trace elements)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:5631",
+    "label": "heavy metal",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:5631",
+    "match": "close"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9002163",
+    "label": "exposure to heavy metal",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9002163",
+    "match": "related"
+   },
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:33521",
+    "label": "metal atom",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:33521",
+    "match": "broad"
+   }
+  ],
+  "Nanoparticles / nanomaterials": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:50803",
+    "label": "nanoparticle",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:50803",
+    "match": "close"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9002233",
+    "label": "exposure to nanoparticle",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9002233",
+    "match": "related"
+   },
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:36973",
+    "label": "graphene",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:36973",
+    "match": "narrow"
+   },
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:32234",
+    "label": "titanium dioxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:32234",
+    "match": "related"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:9001510",
+    "label": "exposure to titanium dioxide",
+    "link": "http://purl.obolibrary.org/obo/ECTO_9001510",
+    "match": "related"
+   },
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:50795",
+    "label": "nanostructure",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:50795",
+    "match": "close"
+   }
+  ],
+  "Gamma radiation (particle radioactivity)": [
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:8000045",
+    "label": "exposure to gamma radiation",
+    "link": "http://purl.obolibrary.org/obo/ECTO_8000045",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:21001218",
+    "label": "gamma-ray radiation",
+    "link": "http://purl.obolibrary.org/obo/ENVO_21001218",
+    "match": "close"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03510037",
+    "label": "radioactive material",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03510037",
+    "match": "related"
+   }
+  ],
+  "Temperature": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Temperature",
+    "label": "Temperature",
+    "link": "https://qudt.org/vocab/quantitykind/Temperature",
+    "match": "exact"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:09200001",
+    "label": "temperature of air",
+    "link": "http://purl.obolibrary.org/obo/ENVO_09200001",
+    "match": "narrow"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0000980",
+    "label": "exposure to temperature of air in surroundings",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0000980",
+    "match": "related"
+   }
+  ],
+  "Relative humidity": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:RelativeHumidity",
+    "label": "Relative Humidity",
+    "link": "https://qudt.org/vocab/quantitykind/RelativeHumidity",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0010007",
+    "label": "exposure to humidity",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0010007",
+    "match": "related"
+   },
+   {
+    "ontology": "PATO",
+    "id": "PATO:0015009",
+    "label": "humidity",
+    "link": "http://purl.obolibrary.org/obo/PATO_0015009",
+    "match": "broad"
+   }
+  ],
+  "Heat index / WBGT": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:WetBulbTemperature",
+    "label": "Wet Bulb Temperature",
+    "link": "https://qudt.org/vocab/quantitykind/WetBulbTemperature",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000305",
+    "label": "high temperature environment",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000305",
+    "match": "related"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:1000007",
+    "label": "exposure to high temperature environment",
+    "link": "http://purl.obolibrary.org/obo/ECTO_1000007",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Temperature",
+    "label": "Temperature",
+    "link": "https://qudt.org/vocab/quantitykind/Temperature",
+    "match": "broad"
+   }
+  ],
+  "Land surface temperature": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Temperature",
+    "label": "Temperature",
+    "link": "https://qudt.org/vocab/quantitykind/Temperature",
+    "match": "broad"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0000979",
+    "label": "exposure to temperature of environmental surroundings",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0000979",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:09200000",
+    "label": "temperature of environmental material",
+    "link": "http://purl.obolibrary.org/obo/ENVO_09200000",
+    "match": "broad"
+   }
+  ],
+  "Noise": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03500022",
+    "label": "noise",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03500022",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:8000044",
+    "label": "exposure to sound radiation",
+    "link": "http://purl.obolibrary.org/obo/ECTO_8000044",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:SoundPressureLevel",
+    "label": "Sound Pressure Level",
+    "link": "https://qudt.org/vocab/quantitykind/SoundPressureLevel",
+    "match": "related"
+   }
+  ],
+  "Light exposure": [
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0000007",
+    "label": "exposure to visible light radiation",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0000007",
+    "match": "exact"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Illuminance",
+    "label": "Illuminance",
+    "link": "https://qudt.org/vocab/quantitykind/Illuminance",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:LuminousExposure",
+    "label": "Luminous Exposure",
+    "link": "https://qudt.org/vocab/quantitykind/LuminousExposure",
+    "match": "close"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:21001215",
+    "label": "visible spectrum radiation",
+    "link": "http://purl.obolibrary.org/obo/ENVO_21001215",
+    "match": "related"
+   }
+  ],
+  "UV radiation": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:21001216",
+    "label": "ultraviolet radiation",
+    "link": "http://purl.obolibrary.org/obo/ENVO_21001216",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:0000006",
+    "label": "exposure to ultraviolet radiation",
+    "link": "http://purl.obolibrary.org/obo/ECTO_0000006",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Irradiance",
+    "label": "Irradiance",
+    "link": "https://qudt.org/vocab/quantitykind/Irradiance",
+    "match": "related"
+   }
+  ],
+  "Radiofrequency EMF": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:21001213",
+    "label": "radio wave radiation",
+    "link": "http://purl.obolibrary.org/obo/ENVO_21001213",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:8000054",
+    "label": "exposure to radiowave radiation",
+    "link": "http://purl.obolibrary.org/obo/ECTO_8000054",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:ElectricFieldStrength",
+    "label": "Electric Field Strength",
+    "link": "https://qudt.org/vocab/quantitykind/ElectricFieldStrength",
+    "match": "related"
+   }
+  ],
+  "Geomagnetic / space weather": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MagneticFluxDensity",
+    "label": "Magnetic Flux Density",
+    "link": "https://qudt.org/vocab/quantitykind/MagneticFluxDensity",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01001080",
+    "label": "space weather",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01001080",
+    "match": "close"
+   }
+  ],
+  "Wind speed": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000793",
+    "label": "atmospheric wind",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000793",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Speed",
+    "label": "Speed",
+    "link": "https://qudt.org/vocab/quantitykind/Speed",
+    "match": "broad"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01001362",
+    "label": "atmospheric wind speed",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01001362",
+    "match": "exact"
+   }
+  ],
+  "Precipitation": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000703",
+    "label": "hydrological precipitation process",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000703",
+    "match": "exact"
+   },
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:1000056",
+    "label": "exposure to rainfall",
+    "link": "http://purl.obolibrary.org/obo/ECTO_1000056",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01001363",
+    "label": "volume of hydrological precipitation",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01001363",
+    "match": "close"
+   }
+  ],
+  "Greenness (NDVI/EVI)": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000355",
+    "label": "vegetation layer",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000355",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:DimensionlessRatio",
+    "label": "Dimensionless Ratio",
+    "link": "https://qudt.org/vocab/quantitykind/DimensionlessRatio",
+    "match": "broad"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01001305",
+    "label": "vegetated area",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01001305",
+    "match": "related"
+   }
+  ],
+  "Pollen": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00010505",
+    "label": "aerosol",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00010505",
+    "match": "broad"
+   }
+  ],
+  "Physical activity": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Acceleration",
+    "label": "Acceleration",
+    "link": "https://qudt.org/vocab/quantitykind/Acceleration",
+    "match": "related"
+   }
+  ],
+  "Heart rate": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:HeartRate",
+    "label": "Heart Rate",
+    "link": "https://qudt.org/vocab/quantitykind/HeartRate",
+    "match": "exact"
+   }
+  ],
+  "Location (GPS)": [
+   {
+    "ontology": "GeoSPARQL",
+    "id": "geo:asWKT",
+    "label": "as WKT",
+    "link": "https://www.opengis.net/ont/geosparql#asWKT",
+    "match": "related"
+   },
+   {
+    "ontology": "schema.org",
+    "id": "schema:GeoCoordinates",
+    "label": "GeoCoordinates",
+    "link": "https://schema.org/GeoCoordinates",
+    "match": "close"
+   }
+  ],
+  "Air exchange rate": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:PER-HR",
+    "label": "Reciprocal Hour (air changes per hour)",
+    "link": "https://qudt.org/vocab/unit/PER-HR",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:InverseTime",
+    "label": "Inverse Time",
+    "link": "https://qudt.org/vocab/quantitykind/InverseTime",
+    "match": "broad"
+   }
+  ],
+  "Nitric oxide (NO)": [
+   {
+    "ontology": "ChEBI",
+    "id": "CHEBI:16480",
+    "label": "nitric oxide",
+    "link": "https://www.ebi.ac.uk/chebi/CHEBI:16480",
+    "match": "exact"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:MoleFraction",
+    "label": "Mole Fraction",
+    "link": "https://qudt.org/vocab/quantitykind/MoleFraction",
+    "match": "related"
+   }
+  ],
+  "Dew point temperature": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:DewPointTemperature",
+    "label": "Dew Point Temperature",
+    "link": "https://qudt.org/vocab/quantitykind/DewPointTemperature",
+    "match": "exact"
+   }
+  ],
+  "Wind direction": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Angle",
+    "label": "Angle",
+    "link": "https://qudt.org/vocab/quantitykind/Angle",
+    "match": "related"
+   }
+  ],
+  "Solar radiation": [
+   {
+    "ontology": "ECTO",
+    "id": "ECTO:8000061",
+    "label": "exposure to Solar radiation",
+    "link": "http://purl.obolibrary.org/obo/ECTO_8000061",
+    "match": "related"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:Irradiance",
+    "label": "Irradiance",
+    "link": "https://qudt.org/vocab/quantitykind/Irradiance",
+    "match": "related"
+   }
+  ],
+  "Barometric pressure": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:AtmosphericPressure",
+    "label": "Atmospheric Pressure",
+    "link": "https://qudt.org/vocab/quantitykind/AtmosphericPressure",
+    "match": "exact"
+   }
+  ],
+  "Particle number concentration": [
+   {
+    "ontology": "QUDT",
+    "id": "quantitykind:ParticleNumberDensity",
+    "label": "Particle Number Density",
+    "link": "https://qudt.org/vocab/quantitykind/ParticleNumberDensity",
+    "match": "related"
+   }
+  ]
+ },
+ "units": {
+  "µg/m³": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:MicroGM-PER-M3",
+    "label": "Microgram per Cubic Metre",
+    "link": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+    "match": "exact"
+   }
+  ],
+  "ng/m³": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:NanoGM-PER-M3",
+    "label": "Nanogram per Cubic Metre",
+    "link": "https://qudt.org/vocab/unit/NanoGM-PER-M3",
+    "match": "exact"
+   }
+  ],
+  "mg/m³": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:MilliGM-PER-M3",
+    "label": "Milligram per Cubic Metre",
+    "link": "https://qudt.org/vocab/unit/MilliGM-PER-M3",
+    "match": "exact"
+   }
+  ],
+  "ppb": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:PPB",
+    "label": "Parts per Billion",
+    "link": "https://qudt.org/vocab/unit/PPB",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000170",
+    "label": "parts per billion",
+    "link": "http://purl.obolibrary.org/obo/UO_0000170",
+    "match": "exact"
+   }
+  ],
+  "ppm": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:PPM",
+    "label": "Parts per Million",
+    "link": "https://qudt.org/vocab/unit/PPM",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000169",
+    "label": "parts per million",
+    "link": "http://purl.obolibrary.org/obo/UO_0000169",
+    "match": "exact"
+   }
+  ],
+  "particles/cm³": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:PER-CentiM3",
+    "label": "Reciprocal Cubic Centimetre",
+    "link": "https://qudt.org/vocab/unit/PER-CentiM3",
+    "match": "close"
+   },
+   {
+    "ontology": "QUDT",
+    "id": "unit:NUM-PER-MilliL",
+    "label": "Number per Millilitre",
+    "link": "https://qudt.org/vocab/unit/NUM-PER-MilliL",
+    "match": "close"
+   }
+  ],
+  "°C": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:DEG_C",
+    "label": "Degree Celsius",
+    "link": "https://qudt.org/vocab/unit/DEG_C",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000027",
+    "label": "degree Celsius",
+    "link": "http://purl.obolibrary.org/obo/UO_0000027",
+    "match": "exact"
+   }
+  ],
+  "°F": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:DEG_F",
+    "label": "Degree Fahrenheit",
+    "link": "https://qudt.org/vocab/unit/DEG_F",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000195",
+    "label": "degree Fahrenheit",
+    "link": "http://purl.obolibrary.org/obo/UO_0000195",
+    "match": "exact"
+   }
+  ],
+  "% (relative humidity)": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:PERCENT_RH",
+    "label": "Percent Relative Humidity",
+    "link": "https://qudt.org/vocab/unit/PERCENT_RH",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000187",
+    "label": "percent",
+    "link": "http://purl.obolibrary.org/obo/UO_0000187",
+    "match": "broad"
+   }
+  ],
+  "dB(A)": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:DeciB_A",
+    "label": "Decibel with A-weighting",
+    "link": "https://qudt.org/vocab/unit/DeciB_A",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000259",
+    "label": "decibel",
+    "link": "http://purl.obolibrary.org/obo/UO_0000259",
+    "match": "broad"
+   }
+  ],
+  "lux": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:LUX",
+    "label": "Lux",
+    "link": "https://qudt.org/vocab/unit/LUX",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000116",
+    "label": "lux",
+    "link": "http://purl.obolibrary.org/obo/UO_0000116",
+    "match": "exact"
+   }
+  ],
+  "V/m": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:V-PER-M",
+    "label": "Volt per Metre",
+    "link": "https://qudt.org/vocab/unit/V-PER-M",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000268",
+    "label": "volt per meter",
+    "link": "http://purl.obolibrary.org/obo/UO_0000268",
+    "match": "exact"
+   }
+  ],
+  "W/m²": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:W-PER-M2",
+    "label": "Watt per Square Metre",
+    "link": "https://qudt.org/vocab/unit/W-PER-M2",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000155",
+    "label": "watt per square meter",
+    "link": "http://purl.obolibrary.org/obo/UO_0000155",
+    "match": "exact"
+   }
+  ],
+  "m/s": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:M-PER-SEC",
+    "label": "Metre per Second",
+    "link": "https://qudt.org/vocab/unit/M-PER-SEC",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000094",
+    "label": "meter per second",
+    "link": "http://purl.obolibrary.org/obo/UO_0000094",
+    "match": "exact"
+   }
+  ],
+  "nT (nanotesla)": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:NanoT",
+    "label": "Nanotesla",
+    "link": "https://qudt.org/vocab/unit/NanoT",
+    "match": "exact"
+   }
+  ],
+  "L/min": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:L-PER-MIN",
+    "label": "Litre per Minute",
+    "link": "https://qudt.org/vocab/unit/L-PER-MIN",
+    "match": "exact"
+   }
+  ],
+  "%": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:PERCENT",
+    "label": "Percent",
+    "link": "https://qudt.org/vocab/unit/PERCENT",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000187",
+    "label": "percent",
+    "link": "http://purl.obolibrary.org/obo/UO_0000187",
+    "match": "exact"
+   }
+  ],
+  "mm": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:MilliM",
+    "label": "Millimetre",
+    "link": "https://qudt.org/vocab/unit/MilliM",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000016",
+    "label": "millimeter",
+    "link": "http://purl.obolibrary.org/obo/UO_0000016",
+    "match": "exact"
+   }
+  ],
+  "K": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:K",
+    "label": "Kelvin",
+    "link": "https://qudt.org/vocab/unit/K",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000012",
+    "label": "kelvin",
+    "link": "http://purl.obolibrary.org/obo/UO_0000012",
+    "match": "exact"
+   }
+  ],
+  "m": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:M",
+    "label": "Metre",
+    "link": "https://qudt.org/vocab/unit/M",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000008",
+    "label": "meter",
+    "link": "http://purl.obolibrary.org/obo/UO_0000008",
+    "match": "exact"
+   }
+  ],
+  "dB": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:DeciB",
+    "label": "Decibel",
+    "link": "https://qudt.org/vocab/unit/DeciB",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000259",
+    "label": "decibel",
+    "link": "http://purl.obolibrary.org/obo/UO_0000259",
+    "match": "exact"
+   }
+  ],
+  "h⁻¹ (per hour)": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:PER-HR",
+    "label": "Reciprocal Hour",
+    "link": "https://qudt.org/vocab/unit/PER-HR",
+    "match": "exact"
+   }
+  ],
+  "Hz": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:HZ",
+    "label": "Hertz",
+    "link": "https://qudt.org/vocab/unit/HZ",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000106",
+    "label": "hertz",
+    "link": "http://purl.obolibrary.org/obo/UO_0000106",
+    "match": "exact"
+   }
+  ]
+ },
+ "micro_environment": {
+  "Home / residence": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000417",
+    "label": "house",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000417",
+    "match": "close"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03501323",
+    "label": "residential environment",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03501323",
+    "match": "exact"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000744",
+    "label": "human dwelling",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000744",
+    "match": "exact"
+   }
+  ],
+  "School": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03501130",
+    "label": "school building",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03501130",
+    "match": "narrow"
+   }
+  ],
+  "Workplace / occupational": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01001224",
+    "label": "office",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01001224",
+    "match": "narrow"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000536",
+    "label": "factory",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000536",
+    "match": "narrow"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03501332",
+    "label": "occupational environment",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03501332",
+    "match": "exact"
+   }
+  ],
+  "Transportation / commute": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000604",
+    "label": "vehicle",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000604",
+    "match": "narrow"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00000064",
+    "label": "road",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00000064",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:02000125",
+    "label": "transportation",
+    "link": "http://purl.obolibrary.org/obo/ENVO_02000125",
+    "match": "close"
+   }
+  ],
+  "Kitchen / cooking": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000421",
+    "label": "indoor kitchen",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000421",
+    "match": "exact"
+   }
+  ],
+  "Outdoor ambient": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03501101",
+    "label": "outdoor environment",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03501101",
+    "match": "exact"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00002005",
+    "label": "air",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00002005",
+    "match": "related"
+   }
+  ],
+  "Hospital / clinic": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00002173",
+    "label": "hospital",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00002173",
+    "match": "narrow"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03501331",
+    "label": "healthcare environment",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03501331",
+    "match": "close"
+   }
+  ],
+  "Recreational / park": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00000562",
+    "label": "park",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00000562",
+    "match": "narrow"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01001443",
+    "label": "usage of an environment for recreation",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01001443",
+    "match": "related"
+   }
+  ],
+  "Agricultural / farm": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00000078",
+    "label": "farm",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00000078",
+    "match": "exact"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00000114",
+    "label": "agricultural field",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00000114",
+    "match": "narrow"
+   }
+  ],
+  "Restaurant": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:01000934",
+    "label": "restaurant",
+    "link": "http://purl.obolibrary.org/obo/ENVO_01000934",
+    "match": "exact"
+   }
+  ]
+ },
+ "indoor_outdoor": {
+  "Indoor": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00000073",
+    "label": "building",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00000073",
+    "match": "related"
+   },
+   {
+    "ontology": "SSN",
+    "id": "ssn:Deployment",
+    "label": "Deployment",
+    "link": "http://www.w3.org/ns/ssn/Deployment",
+    "match": "related"
+   }
+  ],
+  "Outdoor": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03501101",
+    "label": "outdoor environment",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03501101",
+    "match": "exact"
+   },
+   {
+    "ontology": "SSN",
+    "id": "ssn:Deployment",
+    "label": "Deployment",
+    "link": "http://www.w3.org/ns/ssn/Deployment",
+    "match": "related"
+   }
+  ],
+  "Indoor and outdoor": [
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:00000073",
+    "label": "building",
+    "link": "http://purl.obolibrary.org/obo/ENVO_00000073",
+    "match": "related"
+   },
+   {
+    "ontology": "ENVO",
+    "id": "ENVO:03501101",
+    "label": "outdoor environment",
+    "link": "http://purl.obolibrary.org/obo/ENVO_03501101",
+    "match": "exact"
+   },
+   {
+    "ontology": "SSN",
+    "id": "ssn:Deployment",
+    "label": "Deployment",
+    "link": "http://www.w3.org/ns/ssn/Deployment",
+    "match": "related"
+   }
+  ]
+ },
+ "time_unit": {
+  "s": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:SEC",
+    "label": "Second",
+    "link": "https://qudt.org/vocab/unit/SEC",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000010",
+    "label": "second",
+    "link": "http://purl.obolibrary.org/obo/UO_0000010",
+    "match": "exact"
+   }
+  ],
+  "min": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:MIN",
+    "label": "Minute",
+    "link": "https://qudt.org/vocab/unit/MIN",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000031",
+    "label": "minute",
+    "link": "http://purl.obolibrary.org/obo/UO_0000031",
+    "match": "exact"
+   }
+  ],
+  "h": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:HR",
+    "label": "Hour",
+    "link": "https://qudt.org/vocab/unit/HR",
+    "match": "exact"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000032",
+    "label": "hour",
+    "link": "http://purl.obolibrary.org/obo/UO_0000032",
+    "match": "exact"
+   }
+  ],
+  "Hourly": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:HR",
+    "label": "Hour",
+    "link": "https://qudt.org/vocab/unit/HR",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000032",
+    "label": "hour",
+    "link": "http://purl.obolibrary.org/obo/UO_0000032",
+    "match": "close"
+   }
+  ],
+  "Daily": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:DAY",
+    "label": "Day",
+    "link": "https://qudt.org/vocab/unit/DAY",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000033",
+    "label": "day",
+    "link": "http://purl.obolibrary.org/obo/UO_0000033",
+    "match": "close"
+   }
+  ],
+  "Monthly": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:MO",
+    "label": "Month",
+    "link": "https://qudt.org/vocab/unit/MO",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000035",
+    "label": "month",
+    "link": "http://purl.obolibrary.org/obo/UO_0000035",
+    "match": "close"
+   }
+  ],
+  "Annual": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:YR",
+    "label": "Year",
+    "link": "https://qudt.org/vocab/unit/YR",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000036",
+    "label": "year",
+    "link": "http://purl.obolibrary.org/obo/UO_0000036",
+    "match": "close"
+   }
+  ],
+  "week": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:WK",
+    "label": "Week",
+    "link": "https://qudt.org/vocab/unit/WK",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000034",
+    "label": "week",
+    "link": "http://purl.obolibrary.org/obo/UO_0000034",
+    "match": "close"
+   }
+  ],
+  "day": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:DAY",
+    "label": "Day",
+    "link": "https://qudt.org/vocab/unit/DAY",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000033",
+    "label": "day",
+    "link": "http://purl.obolibrary.org/obo/UO_0000033",
+    "match": "close"
+   }
+  ],
+  "month": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:MO",
+    "label": "Month",
+    "link": "https://qudt.org/vocab/unit/MO",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000035",
+    "label": "month",
+    "link": "http://purl.obolibrary.org/obo/UO_0000035",
+    "match": "close"
+   }
+  ],
+  "year": [
+   {
+    "ontology": "QUDT",
+    "id": "unit:YR",
+    "label": "Year",
+    "link": "https://qudt.org/vocab/unit/YR",
+    "match": "close"
+   },
+   {
+    "ontology": "UO",
+    "id": "UO:0000036",
+    "label": "year",
+    "link": "http://purl.obolibrary.org/obo/UO_0000036",
+    "match": "close"
+   }
+  ]
+ },
+ "sosa_role": {
+  "Sensor": [
+   {
+    "ontology": "SOSA",
+    "id": "sosa:Sensor",
+    "label": "Sensor",
+    "link": "http://www.w3.org/ns/sosa/Sensor",
+    "match": "exact"
+   }
+  ],
+  "Sampler": [
+   {
+    "ontology": "SOSA",
+    "id": "sosa:Sampler",
+    "label": "Sampler",
+    "link": "http://www.w3.org/ns/sosa/Sampler",
+    "match": "exact"
+   }
+  ],
+  "Platform": [
+   {
+    "ontology": "SOSA",
+    "id": "sosa:Platform",
+    "label": "Platform",
+    "link": "http://www.w3.org/ns/sosa/Platform",
+    "match": "exact"
+   }
+  ],
+  "Procedure": [
+   {
+    "ontology": "SOSA",
+    "id": "sosa:Procedure",
+    "label": "Procedure",
+    "link": "http://www.w3.org/ns/sosa/Procedure",
+    "match": "exact"
+   }
+  ],
+  "Other": []
+ },
+ "instrument_class": {
+  "PTR-MS": [
+   {
+    "ontology": "OBI",
+    "id": "OBI:0000049",
+    "label": "mass spectrometer",
+    "link": "http://purl.obolibrary.org/obo/OBI_0000049",
+    "match": "broad"
+   }
+  ],
+  "GC-MS / high-resolution MS": [
+   {
+    "ontology": "OBI",
+    "id": "OBI:0000542",
+    "label": "gas chromatography equipment",
+    "link": "http://purl.obolibrary.org/obo/OBI_0000542",
+    "match": "broad"
+   },
+   {
+    "ontology": "OBI",
+    "id": "OBI:0000049",
+    "label": "mass spectrometer",
+    "link": "http://purl.obolibrary.org/obo/OBI_0000049",
+    "match": "broad"
+   },
+   {
+    "ontology": "OBI",
+    "id": "OBI:0003110",
+    "label": "gas chromatography mass spectrometry assay",
+    "link": "http://purl.obolibrary.org/obo/OBI_0003110",
+    "match": "related"
+   }
+  ]
+ },
+ "instrument_properties": {
+  "MODEL_NAME": [
+   {
+    "ontology": "schema.org",
+    "id": "schema:name",
+    "label": "name",
+    "link": "https://schema.org/name",
+    "match": "broad"
+   },
+   {
+    "ontology": "schema.org",
+    "id": "schema:model",
+    "label": "model",
+    "link": "https://schema.org/model",
+    "match": "exact"
+   }
+  ],
+  "MANUFACTURER": [
+   {
+    "ontology": "SAREF",
+    "id": "saref:hasManufacturer",
+    "label": "has manufacturer",
+    "link": "https://saref.etsi.org/core/hasManufacturer",
+    "match": "exact"
+   },
+   {
+    "ontology": "schema.org",
+    "id": "schema:manufacturer",
+    "label": "manufacturer",
+    "link": "https://schema.org/manufacturer",
+    "match": "close"
+   }
+  ],
+  "TYPE_OF_INSTRUMENT": [
+   {
+    "ontology": "SOSA",
+    "id": "sosa:Sensor",
+    "label": "Sensor",
+    "link": "http://www.w3.org/ns/sosa/Sensor",
+    "match": "related"
+   }
+  ]
+ },
+ "aliases": {
+  "measured_species": {
+   "NO": "Nitric oxide (NO)",
+   "Global radiation": "Solar radiation",
+   "Air pressure": "Barometric pressure",
+   "Sea level pressure": "Barometric pressure",
+   "Atmospheric pressure": "Barometric pressure",
+   "Dew point": "Dew point temperature",
+   "Ultrafine particles": "Ultrafine particles (UFP)",
+   "Black carbon (BC)": "Black carbon",
+   "Ozone": "Ozone (O3)",
+   "Nitrogen dioxide": "Nitrogen dioxide (NO2)",
+   "Carbon monoxide": "Carbon monoxide (CO)",
+   "Sulfur dioxide": "Sulfur dioxide (SO2)",
+   "Carbon dioxide": "Carbon dioxide (CO2)",
+   "Relative humidity (RH)": "Relative humidity",
+   "Air temperature": "Temperature",
+   "VOCs": "Volatile organic compounds (VOCs)",
+   "PAHs": "Polycyclic aromatic hydrocarbons (PAHs)",
+   "NOx": "Nitrogen oxides (NOx)"
+  },
+  "units": {
+   "nT": "nT (nanotesla)",
+   "ppbv": "ppb",
+   "#/cm³ (particle number)": "particles/cm³",
+   "N/cm³": "particles/cm³",
+   "#/cm³": "particles/cm³",
+   "h−1": "h⁻¹ (per hour)",
+   "h-1": "h⁻¹ (per hour)",
+   "μg/m³": "µg/m³",
+   "ug/m3": "µg/m³",
+   "dBA": "dB(A)",
+   "% RH": "% (relative humidity)"
+  },
+  "micro_environment": {}
+ },
+ "instrument_catalog": [
+  {
+   "name": "PurpleAir",
+   "regex": "PurpleAir|Purple Air",
+   "type": "Low-cost optical particle sensor",
+   "manufacturer": "PurpleAir Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Plantower PMS series",
+   "regex": "Plantower|PMS\\s?[1357]003|PMSA003",
+   "type": "Low-cost optical particle sensor",
+   "manufacturer": "Plantower",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Sensirion SPS30",
+   "regex": "SPS30",
+   "type": "Low-cost optical particle sensor",
+   "manufacturer": "Sensirion",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Alphasense sensors (OPC-N2/N3, electrochemical)",
+   "regex": "Alphasense|OPC-N[23]",
+   "type": "Optical particle counter / electrochemical gas sensor",
+   "manufacturer": "Alphasense",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Dylos DC1100/DC1700",
+   "regex": "Dylos|DC\\s?1[17]00",
+   "type": "Low-cost laser particle counter",
+   "manufacturer": "Dylos Corp.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "AirBeam",
+   "regex": "AirBeam",
+   "type": "Low-cost personal particle sensor",
+   "manufacturer": "HabitatMap",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Atmotube",
+   "regex": "Atmotube",
+   "type": "Wearable air quality monitor",
+   "manufacturer": "Atmotech",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "AQMesh",
+   "regex": "AQMesh",
+   "type": "Multi-pollutant sensor node",
+   "manufacturer": "Environmental Instruments Ltd",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Clarity Node",
+   "regex": "Clarity Node|Clarity Movement",
+   "type": "Multi-pollutant sensor node",
+   "manufacturer": "Clarity Movement Co.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Aeroqual",
+   "regex": "Aeroqual",
+   "type": "Gas/particle monitor",
+   "manufacturer": "Aeroqual Ltd",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "AirU",
+   "regex": "\\bAirU\\b",
+   "type": "Low-cost particle sensor",
+   "manufacturer": "University of Utah",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Foobot",
+   "regex": "Foobot",
+   "type": "Indoor air quality monitor",
+   "manufacturer": "Airoxlab",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Awair",
+   "regex": "\\bAwair\\b",
+   "type": "Indoor air quality monitor",
+   "manufacturer": "Awair Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "AS-LUNG",
+   "regex": "AS-LUNG",
+   "type": "Low-cost particle sensor",
+   "manufacturer": "Academia Sinica",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "GRIMM aerosol spectrometer",
+   "regex": "GRIMM|EDM[- ]?180",
+   "type": "Optical aerosol spectrometer (reference)",
+   "manufacturer": "GRIMM Aerosol Technik",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "MicroPEM",
+   "regex": "MicroPEM|microPEM",
+   "type": "Personal particle exposure monitor",
+   "manufacturer": "RTI International",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "UPAS",
+   "regex": "\\bUPAS\\b|Ultrasonic Personal A\\w+ Sampler",
+   "type": "Personal gravimetric air sampler",
+   "manufacturer": "Access Sensor Technologies",
+   "sosa_role": "Sampler"
+  },
+  {
+   "name": "PATS+",
+   "regex": "PATS\\+|Particle and Temperature Sensor",
+   "type": "Household particle and temperature sensor",
+   "manufacturer": "Berkeley Air Monitoring Group",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Aethalometer (microAeth AE51/MA200, AE16/AE33)",
+   "regex": "AE51|AE-51|microAeth|MA200|MA350|MA300|AE33|AE-16|[Aa]ethalometer",
+   "type": "Black carbon monitor",
+   "manufacturer": "AethLabs / Magee Scientific",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "TSI DustTrak",
+   "regex": "DustTrak|Dust Trak|DustTRAK",
+   "type": "Photometric aerosol monitor",
+   "manufacturer": "TSI Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "TSI SidePak",
+   "regex": "SidePak|Side Pak",
+   "type": "Personal photometric aerosol monitor",
+   "manufacturer": "TSI Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "TSI P-Trak",
+   "regex": "P-Trak|PTrak|P-TRAK",
+   "type": "Ultrafine particle counter",
+   "manufacturer": "TSI Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Condensation particle counter (CPC)",
+   "regex": "condensation particle counter|\\bCPC\\b",
+   "type": "Condensation particle counter",
+   "manufacturer": "TSI Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Scanning mobility particle sizer (SMPS)",
+   "regex": "\\bSMPS\\b|scanning mobility particle",
+   "type": "Particle size spectrometer",
+   "manufacturer": "TSI Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Optical / aerodynamic particle sizer (OPS/APS)",
+   "regex": "[Oo]ptical [Pp]article [Ss]i[zs]e|Aerodynamic Particle Sizer|OPS 3330|Model 3330|APS 3321|model 3321",
+   "type": "Particle size spectrometer",
+   "manufacturer": "TSI Inc.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "ELPI",
+   "regex": "\\bELPI\\b",
+   "type": "Electrical low pressure impactor",
+   "manufacturer": "Dekati",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "DiSCmini",
+   "regex": "DiSCmini",
+   "type": "Personal ultrafine particle monitor",
+   "manufacturer": "Testo",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Partector",
+   "regex": "Partector",
+   "type": "Personal nanoparticle monitor",
+   "manufacturer": "naneos",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "NanoTracer",
+   "regex": "NanoTracer",
+   "type": "Personal nanoparticle monitor",
+   "manufacturer": "Philips",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Personal UFP monitor (PUFP C200)",
+   "regex": "PUFP",
+   "type": "Personal ultrafine particle monitor",
+   "manufacturer": "EnMont LLC",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "personalDataRAM (pDR)",
+   "regex": "pDR[- ]?1\\d00|DataRAM",
+   "type": "Personal nephelometer",
+   "manufacturer": "Thermo Fisher Scientific",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "MiniVol TAS",
+   "regex": "MiniVol|Mini[- ]Vol",
+   "type": "Portable gravimetric air sampler",
+   "manufacturer": "Airmetrics",
+   "sosa_role": "Sampler"
+  },
+  {
+   "name": "Harvard impactor / PEM",
+   "regex": "Harvard impactor|Personal Environmental Monitor|\\bHPEM\\b",
+   "type": "Gravimetric impactor sampler",
+   "manufacturer": "SKC / Harvard",
+   "sosa_role": "Sampler"
+  },
+  {
+   "name": "Sioutas cascade impactor",
+   "regex": "Sioutas",
+   "type": "Personal cascade impactor",
+   "manufacturer": "SKC Inc.",
+   "sosa_role": "Sampler"
+  },
+  {
+   "name": "Personal sampling pump (SKC, Gilian)",
+   "regex": "\\bSKC\\b|Gilian",
+   "type": "Personal sampling pump",
+   "manufacturer": "SKC Inc. / Sensidyne",
+   "sosa_role": "Sampler"
+  },
+  {
+   "name": "BAM-1020 (beta attenuation monitor)",
+   "regex": "BAM[- ]?10[12]0|[Bb]eta [Aa]ttenuation",
+   "type": "Beta attenuation monitor",
+   "manufacturer": "Met One Instruments",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "TEOM",
+   "regex": "\\bTEOM\\b|tapered element",
+   "type": "Tapered element oscillating microbalance",
+   "manufacturer": "Thermo Fisher Scientific",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Regulatory monitoring stations (e.g., EPA AQS)",
+   "regex": "Air Quality System|\\bAQS\\b|regulatory monitor|monitoring stations?|monitoring sites?|fixed[- ]site monitor",
+   "type": "Regulatory air monitoring station",
+   "manufacturer": "",
+   "sosa_role": "Platform"
+  },
+  {
+   "name": "Ogawa passive sampler",
+   "regex": "Ogawa",
+   "type": "Passive diffusion sampler",
+   "manufacturer": "Ogawa & Co.",
+   "sosa_role": "Sampler"
+  },
+  {
+   "name": "Passive diffusion sampler",
+   "regex": "passive (diffusion )?(sampler|tube|badge)|diffusion tube|Radiello",
+   "type": "Passive diffusion sampler",
+   "manufacturer": "",
+   "sosa_role": "Sampler"
+  },
+  {
+   "name": "Lascar EL-USB-CO logger",
+   "regex": "Lascar|EL-USB",
+   "type": "CO / temperature data logger",
+   "manufacturer": "Lascar Electronics",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "CO dosimeter (MSA, Bedfont)",
+   "regex": "MSA Safety|Bedfont|CO dosimeter",
+   "type": "Electrochemical CO monitor",
+   "manufacturer": "MSA Safety / Bedfont",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "HOBO data logger",
+   "regex": "\\bHOBO\\b",
+   "type": "Temperature/RH/CO2 data logger",
+   "manufacturer": "Onset Computer Corp.",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "iButton",
+   "regex": "iButton",
+   "type": "Temperature/RH data logger",
+   "manufacturer": "Maxim Integrated",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Kestrel weather meter",
+   "regex": "Kestrel",
+   "type": "Portable weather / heat stress meter",
+   "manufacturer": "Kestrel Instruments",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "WBGT / heat stress meter",
+   "regex": "QUESTemp|WBGT meter|heat stress monitor",
+   "type": "Heat stress meter",
+   "manufacturer": "",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Testo instrument",
+   "regex": "\\bTesto\\b",
+   "type": "Indoor climate / CO2 meter",
+   "manufacturer": "Testo SE",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "NDIR CO2 sensor (Telaire, SenseAir, LI-COR)",
+   "regex": "Telaire|SenseAir|NDIR|LI-COR",
+   "type": "NDIR CO2 sensor",
+   "manufacturer": "",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "PTR-MS",
+   "regex": "PTR-MS|PTR-ToF|proton transfer reaction",
+   "type": "Proton transfer reaction mass spectrometer",
+   "manufacturer": "IONICON",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "GC-MS / high-resolution MS",
+   "regex": "GC[-/]MS|gas chromatography|high resolution mass spectrometry|HRMS",
+   "type": "Chromatography–mass spectrometry (lab analysis)",
+   "manufacturer": "",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "OC/EC carbon analyzer (Sunset, DRI)",
+   "regex": "Sunset Lab|Sunset Instruments|EC Aerosol Analyzer|ECOC|OC/EC Carbon Analyzer",
+   "type": "Thermal-optical carbon analyzer (lab)",
+   "manufacturer": "Sunset Laboratory / DRI",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Reflectometer / transmissometer (BC)",
+   "regex": "[Rr]eflectometer|[Tt]ransmissometer|SootScan",
+   "type": "Optical filter analysis for black carbon",
+   "manufacturer": "Diffusion Systems / Magee Scientific",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "ActiGraph accelerometer",
+   "regex": "ActiGraph|Actigraph|GT3X",
+   "type": "Accelerometer",
+   "manufacturer": "ActiGraph LLC",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "GENEActiv / Axivity accelerometer",
+   "regex": "GENEActiv|Axivity",
+   "type": "Accelerometer",
+   "manufacturer": "Activinsights / Axivity",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "GPS logger",
+   "regex": "GPS (logger|device|unit|receiver|tracker)|Qstarz|Garmin|Suunto",
+   "type": "GPS logger",
+   "manufacturer": "",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Smartphone",
+   "regex": "[Ss]martphone|mobile phone app",
+   "type": "Smartphone",
+   "manufacturer": "",
+   "sosa_role": "Platform"
+  },
+  {
+   "name": "Bluetooth Low Energy beacons",
+   "regex": "Bluetooth|\\bBLE\\b|[Bb]eacons?",
+   "type": "Indoor localization beacon",
+   "manufacturer": "",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Sound level meter / noise dosimeter",
+   "regex": "sound level meter|noise dosimeter|Larson[- ]Davis|Svantek|Cirrus",
+   "type": "Sound level meter",
+   "manufacturer": "",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "RF-EMF exposimeter",
+   "regex": "exposimeter|ExpoM|EME Spy",
+   "type": "RF-EMF exposimeter",
+   "manufacturer": "",
+   "sosa_role": "Sensor"
+  },
+  {
+   "name": "Satellite AOD (MODIS/MAIAC/VIIRS)",
+   "regex": "MODIS|MAIAC|VIIRS|MISR|aerosol optical depth|\\bAOD\\b",
+   "type": "Satellite remote sensing",
+   "manufacturer": "NASA",
+   "sosa_role": "Platform"
+  },
+  {
+   "name": "Satellite NO2 (TROPOMI/OMI)",
+   "regex": "TROPOMI|Sentinel-5P|\\bOMI\\b",
+   "type": "Satellite remote sensing",
+   "manufacturer": "ESA / NASA",
+   "sosa_role": "Platform"
+  },
+  {
+   "name": "Landsat / Sentinel-2 imagery",
+   "regex": "Landsat|Sentinel-2",
+   "type": "Satellite remote sensing",
+   "manufacturer": "USGS / ESA",
+   "sosa_role": "Platform"
+  },
+  {
+   "name": "Chemical transport model (CMAQ/WRF-Chem/GEOS-Chem)",
+   "regex": "\\bCMAQ\\b|WRF-Chem|GEOS-Chem|chemical transport model|CAMx",
+   "type": "Air quality model",
+   "manufacturer": "",
+   "sosa_role": "Procedure"
+  },
+  {
+   "name": "Land use regression model",
+   "regex": "[Ll]and[- ]use regression|\\bLUR\\b",
+   "type": "Exposure model",
+   "manufacturer": "",
+   "sosa_role": "Procedure"
+  },
+  {
+   "name": "Machine-learning exposure model",
+   "regex": "random forest|[Mm]achine learning|XGBoost|neural network|ensemble model",
+   "type": "Exposure model",
+   "manufacturer": "",
+   "sosa_role": "Procedure"
+  },
+  {
+   "name": "Gridded meteorology (ERA5/PRISM/Daymet/gridMET/NLDAS)",
+   "regex": "ERA5|ERA-Interim|PRISM|Daymet|gridMET|NLDAS|MERRA",
+   "type": "Gridded climate data",
+   "manufacturer": "",
+   "sosa_role": "Procedure"
+  },
+  {
+   "name": "Weather stations (NOAA etc.)",
+   "regex": "NOAA|weather stations?|meteorological stations?",
+   "type": "Meteorological station",
+   "manufacturer": "",
+   "sosa_role": "Platform"
+  },
+  {
+   "name": "Air purifier / HEPA filter (intervention)",
+   "regex": "HEPA|air purifier|air cleaner|Corsi-Rosenthal|portable air (filter|clean)",
+   "type": "Air filtration device (intervention, not a sensor)",
+   "manufacturer": "",
+   "sosa_role": "Other"
+  },
+  {
+   "name": "Robot platform",
+   "regex": "\\b[Rr]obot",
+   "type": "Mobile robotic sensing platform",
+   "manufacturer": "",
+   "sosa_role": "Platform"
+  }
+ ]
+}

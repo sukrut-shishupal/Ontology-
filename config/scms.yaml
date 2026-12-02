@@ -1,0 +1,82 @@
+# SCMS literature-to-ontology pipeline configuration.
+# Edit this file to change fields, ontologies or models; no code changes needed.
+
+llm:
+  provider: anthropic            # needs the ANTHROPIC_API_KEY environment variable
+  extract_model: claude-sonnet-5-5
+  verify_model: claude-opus-5-5   # use a stronger model to check the first one
+  map_model: claude-sonnet-5-5
+  max_tokens: 8000
+  temperature: 0
+
+pipeline:
+  max_reextract_rounds: 2        # extractor <-> verifier loop before a human sees it
+  evidence_min_similarity: 85    # 0-100; a value's quote must match the paper text at least this well
+  max_text_chars: 60000          # abstract + methods (+ results tables) sent to the model
+  candidates_per_term: 8         # ontology DB candidates shown to the mapper
+  checkpoint_db: work/checkpoints.sqlite
+  results_dir: work/results
+
+ontology_db:
+  path: work/ontology.sqlite
+  rdf_store: work/ontology_rdf    # Oxigraph store (SPARQL over the same terms)
+  sources:                        # downloaded by `scms build-ontology-db`; local copies in data/ontologies are used first
+    - {name: ECTO, format: obo, file: ecto.obo, url: "https://raw.githubusercontent.com/EnvironmentOntology/environmental-exposure-ontology/master/ecto.obo"}
+    - {name: ENVO, format: obo, file: envo.obo, url: "https://raw.githubusercontent.com/EnvironmentOntology/envo/master/envo.obo"}
+    - {name: UO,   format: obo, file: uo.obo,   url: "https://raw.githubusercontent.com/bio-ontology-research-group/unit-ontology/master/uo.obo"}
+    - {name: OBI,  format: obo, file: obi.obo,  url: "https://raw.githubusercontent.com/obi-ontology/obi/master/views/obi.obo"}
+    - {name: QUDT-units, format: qudt, file: VOCAB_QUDT-UNITS-ALL.ttl, url: "https://raw.githubusercontent.com/qudt/qudt-public-repo/main/src/main/rdf/vocab/unit/VOCAB_QUDT-UNITS-ALL.ttl"}
+    - {name: QUDT-quantitykinds, format: qudt, file: VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl, url: "https://raw.githubusercontent.com/qudt/qudt-public-repo/main/src/main/rdf/vocab/quantitykinds/VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl"}
+    # Optional, larger sources. Enable them on a machine that can reach these hosts:
+    - {name: ChEBI, format: obo, file: chebi_lite.obo.gz, url: "https://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.obo.gz", optional: true}
+    - {name: PATO,  format: obo, file: pato.obo, url: "http://purl.obolibrary.org/obo/pato.obo", optional: true}
+
+# Which ontologies the mapper may use for each SCMS element (by ID prefix).
+element_ontologies:
+  measured_species: [CHEBI, ENVO, ECTO, PATO, quantitykind]
+  units: [unit, UO]
+  micro_environment: [ENVO]
+  indoor_outdoor: [ENVO]
+  time_unit: [unit, UO]
+  instrument_class: [OBI, ENVO]
+
+# SCMS data elements and the definitions given to the extractor and the verifier.
+fields:
+  measured_species:
+    scms: Output / Measured Species
+    definition: >-
+      Environmental variables this study actually measured, modeled or obtained as data: exposures and
+      environmental covariates such as temperature or RH. Exclude background or discussion mentions,
+      health outcomes and biomarkers.
+  instruments_or_data_sources:
+    scms: Instrument / Model Name, Type of Instrument, Manufacturer
+    definition: >-
+      Devices, monitoring networks, satellite products or models that this study used to obtain environmental
+      data, with model and manufacturer as written. Exclude statistical software, balances and filters, and
+      devices used only as interventions (e.g., air purifiers) unless they also measured something.
+  units:
+    scms: Output / Unit
+    definition: Units this study used to report environmental measurements. Exclude flow rates and lab conditions.
+  data_collection_resolution:
+    scms: Output / Data Collection Resolution
+    definition: The time step at which data were logged or recorded (e.g., 1 s, 1 min, 1 h). Not averaging windows.
+  averaging_period:
+    scms: Output / Averaging Period (extension)
+    definition: Temporal aggregation of the exposure metric (e.g., hourly, daily, 8-h max, 48 h, annual).
+  micro_environment:
+    scms: Output / Micro-environment
+    definition: >-
+      Where exposure or measurement took place (home, school, workplace, transportation, kitchen, outdoor
+      ambient, ...). A hospital that only supplied health records is not a micro-environment.
+  indoor_outdoor:
+    scms: Output / Indoor/Outdoor Data Collection
+    definition: One of Indoor, Outdoor, Indoor and outdoor, Not stated, for where environmental data were collected.
+  country:
+    scms: Output / Country
+    definition: Where the study took place. Never author affiliations or manufacturer addresses.
+  state_region:
+    scms: Output / State (Province)
+    definition: State, province or region of the study area.
+  city:
+    scms: Output / City
+    definition: City or county of the study area.

@@ -1,0 +1,7 @@
+# Everything mapped under ENVO:00010505 'aerosol'. Note: in ENVO, PM2.5/PM10/UFP sit under
+# 'aerosolised solids' -> 'aerosol', NOT under 'particulate environmental material' (ENVO:01000060).
+SELECT ?species (COUNT(DISTINCT ?paper) AS ?papers) WHERE {
+  ?paper scms:measuredSpecies ?t . ?t skos:prefLabel ?species .
+  ?t skos:exactMatch|skos:closeMatch|skos:broadMatch ?cls .
+  ?cls rdfs:subClassOf* <http://purl.obolibrary.org/obo/ENVO_00010505> .
+} GROUP BY ?species ORDER BY DESC(?papers)

@@ -1,0 +1,6 @@
+SELECT ?instrument ?role (COUNT(DISTINCT ?paper) AS ?papers) WHERE {
+  ?paper scms:measuredSpecies ?sp ; scms:microEnvironment ?me ; scms:usesInstrument ?inst .
+  ?sp skos:prefLabel "PM2.5" .
+  ?me skos:prefLabel "Home / residence" .
+  ?inst schema:model ?instrument ; a ?role .
+} GROUP BY ?instrument ?role ORDER BY DESC(?papers)

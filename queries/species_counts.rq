@@ -1,0 +1,4 @@
+SELECT ?species ?class ?classLabel (COUNT(DISTINCT ?paper) AS ?papers) WHERE {
+  ?paper scms:measuredSpecies ?t . ?t skos:prefLabel ?species .
+  OPTIONAL { ?t skos:exactMatch|skos:closeMatch ?class . OPTIONAL { ?class rdfs:label ?classLabel } }
+} GROUP BY ?species ?class ?classLabel ORDER BY DESC(?papers)

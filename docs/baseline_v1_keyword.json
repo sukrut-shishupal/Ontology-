@@ -1,0 +1,90 @@
+{
+ "measured_species": {
+  "precision": 0.8833333333333333,
+  "recall": 0.6347305389221557,
+  "f1": 0.7386759581881533,
+  "tp": 318,
+  "predicted": 360,
+  "gold": 501
+ },
+ "instruments_or_data_sources": {
+  "precision": 0.7518796992481203,
+  "recall": 0.45662100456621,
+  "f1": 0.5681818181818182,
+  "tp": 200,
+  "predicted": 266,
+  "gold": 438
+ },
+ "units": {
+  "precision": 0.7965116279069767,
+  "recall": 0.5661157024793388,
+  "f1": 0.6618357487922706,
+  "tp": 137,
+  "predicted": 172,
+  "gold": 242
+ },
+ "data_collection_resolution": {
+  "precision": 0.43410852713178294,
+  "recall": 0.3835616438356164,
+  "f1": 0.40727272727272723,
+  "tp": 56,
+  "predicted": 129,
+  "gold": 146
+ },
+ "averaging_period": {
+  "precision": 0.8727272727272727,
+  "recall": 0.2033898305084746,
+  "f1": 0.32989690721649484,
+  "tp": 48,
+  "predicted": 55,
+  "gold": 236
+ },
+ "micro_environment": {
+  "precision": 0.7085427135678392,
+  "recall": 0.6211453744493393,
+  "f1": 0.6619718309859155,
+  "tp": 141,
+  "predicted": 199,
+  "gold": 227
+ },
+ "indoor_outdoor": {
+  "precision": 1.0,
+  "recall": 0.5217391304347826,
+  "f1": 0.6857142857142856,
+  "tp": 60,
+  "predicted": 60,
+  "gold": 115
+ },
+ "country": {
+  "precision": 0.9523809523809523,
+  "recall": 0.8403361344537815,
+  "f1": 0.8928571428571429,
+  "tp": 100,
+  "predicted": 105,
+  "gold": 119
+ },
+ "state_region": {
+  "precision": 0.9210526315789473,
+  "recall": 0.26119402985074625,
+  "f1": 0.40697674418604646,
+  "tp": 35,
+  "predicted": 38,
+  "gold": 134
+ },
+ "city": {
+  "precision": 0.8933333333333333,
+  "recall": 0.4652777777777778,
+  "f1": 0.6118721461187214,
+  "tp": 67,
+  "predicted": 75,
+  "gold": 144
+ },
+ "ALL": {
+  "precision": 0.796435915010281,
+  "recall": 0.5047784535186794,
+  "tp": 1162,
+  "predicted": 1459,
+  "gold": 2302
+ },
+ "_papers": 119
+}

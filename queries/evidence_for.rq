@@ -1,0 +1,4 @@
+SELECT ?title ?evidence WHERE {
+  ?a a scms:Assertion ; scms:field "measured_species" ; scms:value "Ozone (O3)" ; scms:evidence ?evidence ; prov:wasDerivedFrom ?p .
+  ?p schema:name ?title .
+} ORDER BY ?title

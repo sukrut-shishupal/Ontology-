@@ -1,0 +1,92 @@
+instrument	role	papers
+Regulatory monitoring stations (e.g., EPA AQS)	http://www.w3.org/ns/sosa/Platform	16
+Satellite AOD (MODIS/MAIAC/VIIRS)	http://www.w3.org/ns/sosa/Platform	6
+Chemical transport model (CMAQ/WRF-Chem/GEOS-Chem)	http://www.w3.org/ns/sosa/Procedure	5
+Weather stations (NOAA etc.)	http://www.w3.org/ns/sosa/Platform	5
+Plantower PMS series	http://www.w3.org/ns/sosa/Sensor	5
+MicroPEM	http://www.w3.org/ns/sosa/Sensor	5
+Land use regression model	http://www.w3.org/ns/sosa/Procedure	4
+Personal sampling pump (SKC, Gilian)	http://www.w3.org/ns/sosa/Sampler	3
+Reflectometer / transmissometer (BC)	http://www.w3.org/ns/sosa/Sensor	3
+Gridded meteorology (ERA5/PRISM/Daymet/gridMET/NLDAS)	http://www.w3.org/ns/sosa/Procedure	3
+AS-LUNG	http://www.w3.org/ns/sosa/Sensor	3
+GRIMM aerosol spectrometer	http://www.w3.org/ns/sosa/Sensor	3
+Lascar EL-USB-CO logger	http://www.w3.org/ns/sosa/Sensor	3
+Aethalometer (microAeth AE51/MA200, AE16/AE33)	http://www.w3.org/ns/sosa/Sensor	2
+Bluetooth Low Energy beacons	http://www.w3.org/ns/sosa/Sensor	2
+personalDataRAM (pDR)	http://www.w3.org/ns/sosa/Sensor	2
+GPS logger	http://www.w3.org/ns/sosa/Sensor	2
+Harvard impactor / PEM	http://www.w3.org/ns/sosa/Sampler	2
+Sensirion SHT31 (Sensirion AG)	http://www.w3.org/ns/sosa/Sensor	2
+Smartphone	http://www.w3.org/ns/sosa/Platform	2
+CHARLS household questionnaire (cooking fuel)	http://www.w3.org/ns/sosa/Sensor	1
+TMY2 weather data (NSRDB/NREL, Boston Station 14739)	http://www.w3.org/ns/sosa/Sensor	1
+US Census TIGER road network (A1/A2)	http://www.w3.org/ns/sosa/Sensor	1
+Satellite data (product not named)	http://www.w3.org/ns/sosa/Sensor	1
+Inverse distance-squared weighting interpolation (CO, PM2.5)	http://www.w3.org/ns/sosa/Sensor	1
+Personal air quality monitor (PAM), Cambridge/Atmospheric Sensors Ltd	http://www.w3.org/ns/sosa/Sensor	1
+Ogawa passive sampler	http://www.w3.org/ns/sosa/Sampler	1
+Microenvironmental monitor with VP0140 pump (Medo USA) and PM2.5 impactor	http://www.w3.org/ns/sosa/Sensor	1
+Partisol-Plus Model 2025 sequential air sampler (Rupprecht & Patashnick)	http://www.w3.org/ns/sosa/Sensor	1
+Fixed meteorological sites	http://www.w3.org/ns/sosa/Sensor	1
+GeoAir2 portable air monitor	http://www.w3.org/ns/sosa/Sensor	1
+Spatiotemporal mixed-effects regression model (PAH456, EC, NO2, NOx)	http://www.w3.org/ns/sosa/Sensor	1
+PATS+	http://www.w3.org/ns/sosa/Sensor	1
+Harvard Supersite central-site monitor	http://www.w3.org/ns/sosa/Sensor	1
+Sharp cut cyclone (personal sampler inlet)	http://www.w3.org/ns/sosa/Sensor	1
+Dutch land-use database (LGN 2018)	http://www.w3.org/ns/sosa/Sensor	1
+Landsat / Sentinel-2 imagery	http://www.w3.org/ns/sosa/Platform	1
+Epsilon 5 XRF spectrometer (PANalytical)	http://www.w3.org/ns/sosa/Sensor	1
+IMPROVE network	http://www.w3.org/ns/sosa/Sensor	1
+OpenStreetMap roads	http://www.w3.org/ns/sosa/Sensor	1
+Foobot	http://www.w3.org/ns/sosa/Sensor	1
+TSI SidePak	http://www.w3.org/ns/sosa/Sensor	1
+Custom-built indoor pump/cyclone Teflon filter sampler	http://www.w3.org/ns/sosa/Sensor	1
+CALINE4 dispersion model	http://www.w3.org/ns/sosa/Sensor	1
+e-BAM 9800 (Met One)	http://www.w3.org/ns/sosa/Sensor	1
+iButton	http://www.w3.org/ns/sosa/Sensor	1
+CHAPS field sampling campaigns (Fresno/Clovis)	http://www.w3.org/ns/sosa/Sensor	1
+ECMWF meteorological fields	http://www.w3.org/ns/sosa/Sensor	1
+GWR blended (data fusion) model	http://www.w3.org/ns/sosa/Sensor	1
+Alphasense sensors (OPC-N2/N3, electrochemical)	http://www.w3.org/ns/sosa/Sensor	1
+Stochastic PM2.5 spatiotemporal model	http://www.w3.org/ns/sosa/Sensor	1
+LBNL infiltration model	http://www.w3.org/ns/sosa/Sensor	1
+Geocene Dots thermocouple system	http://www.w3.org/ns/sosa/Sensor	1
+TECAN Infinite M200 Pro spectrophotometer (OP assays)	http://www.w3.org/ns/sosa/Sensor	1
+HOBO data logger	http://www.w3.org/ns/sosa/Sensor	1
+Satellite-based temperature exposure model	http://www.w3.org/ns/sosa/Sensor	1
+OC/EC carbon analyzer (Sunset, DRI)	http://www.w3.org/ns/sosa/Sensor	1
+Local ambient PM2.5 monitor (Boston)	http://www.w3.org/ns/sosa/Sensor	1
+UPAS	http://www.w3.org/ns/sosa/Sampler	1
+MassGIS parcel and land use data	http://www.w3.org/ns/sosa/Sensor	1
+Sensirion SPS30	http://www.w3.org/ns/sosa/Sensor	1
+ASOS airport weather monitors	http://www.w3.org/ns/sosa/Sensor	1
+Harvard Supersite (ambient PM2.5)	http://www.w3.org/ns/sosa/Sensor	1
+Vu et al. 1-km daily PM2.5 prediction model	http://www.w3.org/ns/sosa/Sensor	1
+CONTAM 3.2.0.3 (NIST)	http://www.w3.org/ns/sosa/Sensor	1
+Google Open Buildings dataset	http://www.w3.org/ns/sosa/Sensor	1
+Personal PM2.5 monitors (model not specified)	http://www.w3.org/ns/sosa/Sensor	1
+EnergyPlus 8.5 (US DOE)	http://www.w3.org/ns/sosa/Sensor	1
+TEOM	http://www.w3.org/ns/sosa/Sensor	1
+HSPH Micro-environmental Automated Particle Sampler	http://www.w3.org/ns/sosa/Sensor	1
+Duke University-designed low-cost monitor	http://www.w3.org/ns/sosa/Sensor	1
+Machine-learning exposure model	http://www.w3.org/ns/sosa/Procedure	1
+X-ray fluorescence (sulfur)	http://www.w3.org/ns/sosa/Sensor	1
+Supco LOGiT LCV current-voltage logger	http://www.w3.org/ns/sosa/Sensor	1
+SENAMHI and JHU ground PM2.5 stations	http://www.w3.org/ns/sosa/Sensor	1
+miniPATS (Berkeley Air)	http://www.w3.org/ns/sosa/Sensor	1
+ChinaHighAirPollutants (CHAP) dataset	http://www.w3.org/ns/sosa/Sensor	1
+EDXRF	http://www.w3.org/ns/sosa/Sensor	1
+EPA Chemical Speciation Network (CSN)	http://www.w3.org/ns/sosa/Sensor	1
+PM2.5 measuring stations (Salt Lake City)	http://www.w3.org/ns/sosa/Sensor	1
+EPA RadNet monitors (NaI(Tl) gamma spectrometer, TSP high-volume sampler)	http://www.w3.org/ns/sosa/Sensor	1
+Spatio-temporal PLS/universal kriging model (MESA Air)	http://www.w3.org/ns/sosa/Sensor	1
+van Donkelaar et al. (2021) global satellite-derived PM2.5 model	http://www.w3.org/ns/sosa/Sensor	1
+GIS-based spatio-temporal GAM models (6 km grid) for PM2.5 and temperature	http://www.w3.org/ns/sosa/Sensor	1
+PurpleAir	http://www.w3.org/ns/sosa/Sensor	1
+STHAM agent-based model	http://www.w3.org/ns/sosa/Sensor	1
+Tracking Air Pollution in China (TAP) data-fusion dataset	http://www.w3.org/ns/sosa/Sensor	1
+US Embassy Hyderabad PM2.5 monitor	http://www.w3.org/ns/sosa/Sensor	1
+RIVM noise model (Standard Model Instrumentation for Noise Assessments)	http://www.w3.org/ns/sosa/Sensor	1
+Optical transmittance integrating sphere	http://www.w3.org/ns/sosa/Sensor	1
+Airviro Gaussian dispersion model	http://www.w3.org/ns/sosa/Sensor	1

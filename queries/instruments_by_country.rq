@@ -1,0 +1,4 @@
+SELECT ?country ?role (COUNT(DISTINCT ?inst) AS ?instruments) WHERE {
+  ?paper schema:contentLocation ?pl ; scms:usesInstrument ?inst .
+  ?pl schema:addressCountry ?country . ?inst a ?role .
+} GROUP BY ?country ?role ORDER BY ?country ?role
