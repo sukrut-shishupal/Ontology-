@@ -14,6 +14,7 @@ from pathlib import Path
 from .ontology_db import OntologyDB, term_link
 from .prompts import map_prompt
 from .schemas import MappingResult
+from .normalize import canonical
 
 CURATED_FILE = Path(__file__).resolve().parent.parent / "data" / "curated_mappings.json"
 TIME_RX = [("s", r"\bhz\b|\d\s*(s|sec|seconds?)\b|\bsecond"), ("min", r"min"), ("h", r"hour|\bh\b|\d\s*h\b|-h\b|\bhr\b"),
@@ -27,6 +28,8 @@ def load_curated(path: Path = CURATED_FILE) -> dict:
 
 def normalize(element: str, term: str, curated: dict) -> str | None:
     vocab = curated.get(element, {})
+    if element in ("units", "indoor_outdoor"):
+        term = canonical(element, term)
     if term in vocab:
         return term
     alias = curated.get("aliases", {}).get(element, {}).get(term)

@@ -1,13 +1,14 @@
 """Structured outputs the models must return. Every value carries a verbatim evidence quote."""
 from __future__ import annotations
 from typing import Literal
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 FIELDS = ["measured_species", "instruments_or_data_sources", "units", "data_collection_resolution",
           "averaging_period", "micro_environment", "indoor_outdoor", "country", "state_region", "city"]
 
 
 class Value(BaseModel):
+    model_config = ConfigDict(extra="allow")   # replay keeps evidence fingerprints alongside the value
     value: str = Field(description="The value, in the SCMS vocabulary where one fits")
     evidence: str = Field(description="A short VERBATIM quote (5-40 words) copied from the paper text that supports the value")
     section: str = Field(default="", description="Section the quote comes from: abstract, methods, results, table")

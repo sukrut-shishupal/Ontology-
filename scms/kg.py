@@ -24,7 +24,8 @@ MATCH = {"exact": "exactMatch", "close": "closeMatch", "broad": "broadMatch", "n
 FIELD_PRED = {"measured_species": "measuredSpecies", "units": "unit", "micro_environment": "microEnvironment",
               "indoor_outdoor": "indoorOutdoor", "data_collection_resolution": "dataCollectionResolution",
               "averaging_period": "averagingPeriod", "instruments_or_data_sources": "usesInstrument"}
-ROLE_CLASS = {"Sensor": "sosa:Sensor", "Sampler": "sosa:Sampler", "Platform": "sosa:Platform", "Procedure": "sosa:Procedure"}
+ROLE_CLASS = {"Sensor": "sosa:Sensor", "Sampler": "sosa:Sampler", "Platform": "sosa:Platform", "Procedure": "sosa:Procedure",
+              "Dataset": "schema:Dataset"}
 
 
 def N(curie: str) -> ox.NamedNode:

@@ -1,8 +1,8 @@
-FROM python:3.12-slim
-RUN apt-get update && apt-get install -y --no-install-recommends poppler-utils && rm -rf /var/lib/apt/lists/*
+FROM python:3.13-slim
+RUN apt-get update && apt-get install -y --no-install-recommends poppler-utils git && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+COPY requirements.lock .
+RUN pip install --no-cache-dir -r requirements.lock
 COPY . .
-RUN python -m scms build-ontology-db --offline
-ENTRYPOINT ["python", "-m", "scms"]
+RUN pip install --no-cache-dir -e . --no-deps && scms build-ontology-db --offline && python -m pytest && scms replay
+ENTRYPOINT ["scms"]

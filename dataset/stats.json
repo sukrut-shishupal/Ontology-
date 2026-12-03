@@ -1,0 +1,12 @@
+{
+ "instructions": 1440,
+ "by_task": {
+  "map_term": 92,
+  "define_term": 161,
+  "judge_mapping": 117,
+  "extract_field": 1066,
+  "sparql": 4
+ },
+ "term_mappings": 211,
+ "extractions": 2302
+}

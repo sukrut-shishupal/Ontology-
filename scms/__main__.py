@@ -9,6 +9,8 @@
   kg-query FILE.rq            run a SPARQL query against the knowledge graph
   export [RESULTS_DIR] OUT    write results to an Excel workbook
   evaluate [RESULTS_DIR]      precision/recall per field against the gold set
+  replay [--pdf-dir DIR]      re-run all deterministic stages on the stored 119-paper test run and check
+                              that the scores in docs/TEST_REPORT.md are reproduced
 """
 from __future__ import annotations
 import argparse, json, sys
@@ -22,6 +24,7 @@ def main(argv=None):
     ap.add_argument("--config", default=None)
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("build-ontology-db"); b.add_argument("--offline", action="store_true")
+    b.add_argument("--allow-ontology-drift", action="store_true", help="build even if bundled files differ from MANIFEST.json")
     s = sub.add_parser("search"); s.add_argument("term"); s.add_argument("--in", dest="prefixes", nargs="*"); s.add_argument("-k", type=int, default=8)
     r = sub.add_parser("run"); r.add_argument("pdf_dir"); r.add_argument("--limit", type=int); r.add_argument("--interactive", action="store_true",
                                                                                                          help="pause each paper for human review (LangGraph interrupt)")
@@ -30,13 +33,15 @@ def main(argv=None):
     k = sub.add_parser("kg-build"); k.add_argument("results_dir", nargs="?")
     q = sub.add_parser("kg-query"); q.add_argument("file")
     e = sub.add_parser("export"); e.add_argument("results_dir"); e.add_argument("out")
+    rp = sub.add_parser("replay"); rp.add_argument("--pdf-dir"); rp.add_argument("--out")
+    rp.add_argument("--update-expected", action="store_true", help="write the replay scores to docs/test_scores.csv")
     ev = sub.add_parser("evaluate"); ev.add_argument("results_dir", nargs="?"); ev.add_argument("--gold")
     a = ap.parse_args(argv)
     cfg = load_config(a.config)
 
     if a.cmd == "build-ontology-db":
         from . import ontology_db
-        ontology_db.build(cfg, download=not a.offline)
+        ontology_db.build(cfg, download=not a.offline, strict=not a.allow_ontology_drift)
         ontology_db.build_rdf(cfg)
         print(json.dumps(ontology_db.OntologyDB(cfg=cfg).stats(), indent=1))
     elif a.cmd == "search":
@@ -66,6 +71,19 @@ def main(argv=None):
     elif a.cmd == "export":
         from .export import export
         print(export(a.results_dir, a.out))
+    elif a.cmd == "replay":
+        from .replay import replay, compare, write_scores
+        from .evaluate import format_table
+        res = replay(a.out, a.pdf_dir, cfg=cfg)
+        print(json.dumps(res["stats"], indent=1))
+        print(format_table(res["scores"]))
+        if a.update_expected:
+            write_scores(res["scores"])
+            print("wrote docs/test_scores.csv")
+            return 0
+        diffs = compare(res["scores"])
+        print("REPRODUCED: scores match docs/test_scores.csv" if not diffs else "DIFFERENT:\n  " + "\n  ".join(diffs))
+        return 1 if diffs else 0
     elif a.cmd == "evaluate":
         from .evaluate import evaluate, format_table, GOLD
         print(format_table(evaluate(a.results_dir or resolve(cfg, cfg["pipeline"]["results_dir"] + "/x").parent, a.gold or GOLD)))

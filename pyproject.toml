@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scms-pipeline"
+version = "0.2.0"
+description = "Extract SCMS sensor metadata from environmental-health papers and map it to ontologies (LangGraph + ontology DB + RDF knowledge graph)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "langgraph>=1.0",
+  "langgraph-checkpoint-sqlite>=2.0",
+  "langchain-anthropic>=0.3",
+  "pyoxigraph>=0.4",
+  "pydantic>=2.6",
+  "pypdf>=4.0",
+  "pyyaml>=6.0",
+  "rapidfuzz>=3.0",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+scms = "scms.__main__:main"
+
+[tool.setuptools]
+packages = ["scms"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

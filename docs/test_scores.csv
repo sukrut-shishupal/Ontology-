@@ -1,0 +1,12 @@
+field,precision,recall,f1,predicted,gold
+measured_species,0.872,0.882,0.877,507,501
+instruments_or_data_sources,0.759,0.762,0.761,423,421
+units,0.894,0.912,0.903,245,240
+data_collection_resolution,0.725,0.76,0.742,153,146
+averaging_period,0.682,0.792,0.733,274,236
+micro_environment,0.909,0.833,0.869,208,227
+indoor_outdoor,0.974,0.965,0.969,114,115
+country,1.0,0.983,0.992,117,119
+state_region,0.868,0.881,0.874,136,134
+city,0.791,0.944,0.861,172,144
+ALL,0.831,0.855,0.842,2349,2283

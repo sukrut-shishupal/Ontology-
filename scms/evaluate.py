@@ -9,6 +9,7 @@ from pathlib import Path
 from rapidfuzz import fuzz
 
 from .schemas import FIELDS
+from .normalize import canonical
 
 GOLD = Path(__file__).resolve().parent.parent / "data" / "reviewed" / "reviewed_papers.json"
 
@@ -26,7 +27,10 @@ def _match(a: str, b: str) -> bool:
     return a == b or (min(len(a), len(b)) >= 4 and fuzz.token_set_ratio(a, b) >= 88)
 
 
-def score_lists(pred: list[str], gold: list[str]) -> tuple[int, int, int]:
+def score_lists(pred: list[str], gold: list[str], field: str | None = None) -> tuple[int, int, int]:
+    if field:
+        pred = list(dict.fromkeys(canonical(field, x, for_eval=True) for x in pred))
+        gold = list(dict.fromkeys(canonical(field, x, for_eval=True) for x in gold))
     used, tp = set(), 0
     for p in pred:
         for i, g in enumerate(gold):
@@ -57,7 +61,7 @@ def evaluate(results_dir: str | Path, gold_path: str | Path = GOLD, source: str 
         n += 1
         for field in FIELDS:
             pred = [v["value"] for v in (r.get(source) or {}).get(field, [])]
-            tp, np_, ng = score_lists(pred, gold_values(g, field))
+            tp, np_, ng = score_lists(pred, gold_values(g, field), field)
             for i, x in enumerate((tp, np_, ng)):
                 tot[field][i] += x
     rows = {}

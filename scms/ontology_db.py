@@ -144,8 +144,12 @@ def parse_qudt(path: Path, source: str):
 
 
 # ---------------------------------------------------------------- build
-def build(cfg: dict | None = None, download: bool = True, log=print) -> Path:
+def build(cfg: dict | None = None, download: bool = True, log=print, strict: bool = True) -> Path:
+    """Index the ontology releases. Bundled files are checked against data/ontologies/MANIFEST.json first,
+    so every build of the database holds exactly the same terms (strict=False only warns)."""
+    from .provenance import verify_manifest, sha256_file, MANIFEST
     cfg = cfg or load_config()
+    verify_manifest(log=log, strict=strict)
     db_path = resolve(cfg, cfg["ontology_db"]["path"])
     if db_path.exists():
         db_path.unlink()
@@ -161,7 +165,7 @@ def build(cfg: dict | None = None, download: bool = True, log=print) -> Path:
             path = work_dir / src["file"]
             if not path.exists() and download:
                 try:
-                    log(f"downloading {src['name']} ...")
+                    log(f"downloading {src['name']} (not bundled, so not pinned by MANIFEST.json) ...")
                     urllib.request.urlretrieve(src["url"], path)
                 except Exception as e:  # optional sources may be unreachable from some networks
                     log(f"  skipped {src['name']}: {e}")
@@ -189,6 +193,8 @@ def build(cfg: dict | None = None, download: bool = True, log=print) -> Path:
         loaded.append(f"{src['name']}={n}")
         log(f"  {src['name']}: {n} terms")
     con.execute("INSERT OR REPLACE INTO meta VALUES('sources', ?)", (", ".join(loaded),))
+    if MANIFEST.exists():
+        con.execute("INSERT OR REPLACE INTO meta VALUES('manifest_sha256', ?)", (sha256_file(MANIFEST),))
     con.commit()
     con.close()
     return db_path

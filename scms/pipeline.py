@@ -19,9 +19,12 @@ from langgraph.types import interrupt, Command
 
 from .config import load_config, resolve
 from .mapping import load_curated, map_paper
+from .normalize import canonical
 from .ontology_db import OntologyDB
 from .prompts import extract_prompt, verify_prompt
 from .schemas import FIELDS, Extraction, Verification
+from .stages import apply_verification, check_extraction, review_items
+from .provenance import run_info
 from .text import evidence_score, model_text, pdf_title, pdf_to_text, sections
 
 
@@ -75,45 +78,20 @@ def build_graph(cfg: dict | None = None, llm=None, db: OntologyDB | None = None,
         return {"study_type": d.pop("study_type"), "extraction": d, "round": state.get("round", 0) + 1,
                 "log": log(state, "extract", round=state.get("round", 0) + 1, n_values=sum(len(v) for v in d.values()))}
 
-    def _check(values: list[dict], full: str) -> tuple[list, list]:
-        keep, dropped = [], []
-        for v in values:
-            s = evidence_score(v.get("evidence", ""), full)
-            (keep if s >= thr else dropped).append({**v, "evidence_score": round(s)})
-        return keep, dropped
+    def score_for(state):
+        full = state["full_text"]
+        return lambda v: evidence_score(v.get("evidence", ""), full)
 
     def evidence_check(state: PaperState):
-        new, dropped = {}, []
-        for f in FIELDS:
-            keep, drop = _check(state["extraction"].get(f, []), state["full_text"])
-            new[f] = keep
-            dropped += [{"field": f, **d} for d in drop]
+        new, dropped = check_extraction(state["extraction"], score_for(state), thr)
         return {"extraction": new, "log": log(state, "evidence_check", dropped=dropped)}
 
     def verify(state: PaperState):
         ver: Verification = llm.invoke(verify_prompt(cfg, state["title"], state["text"], json.dumps(state["extraction"], ensure_ascii=False)),
                                        Verification, "verify")
-        ex = {f: list(v) for f, v in state["extraction"].items()}
-        changes, fb, disputed = 0, [], []
-        for chk in ver.checks:
-            if chk.field not in ex:
-                continue
-            rm = {r.lower() for r in chk.remove}
-            before = len(ex[chk.field])
-            ex[chk.field] = [v for v in ex[chk.field] if v["value"].lower() not in rm]
-            adds, _ = _check([a.model_dump() for a in chk.add], state["full_text"])
-            have = {v["value"].lower() for v in ex[chk.field]}
-            adds = [a for a in adds if a["value"].lower() not in have]
-            ex[chk.field] += adds
-            n = (before - len(ex[chk.field]) + len(adds)) if chk.remove else len(adds)
-            if chk.verdict != "correct" and (chk.remove or adds):
-                changes += max(n, 1)
-                disputed.append(chk.field)
-                fb.append(f"- {chk.field}: remove {chk.remove or '[]'}; add {[a['value'] for a in adds] or '[]'}. {chk.reason}")
-        if "indoor_outdoor" in ex and len(ex["indoor_outdoor"]) > 1:
-            ex["indoor_outdoor"] = ex["indoor_outdoor"][-1:]
-        return {"extraction": ex, "feedback": "\n".join(fb), "disputed": disputed,
-                "log": log(state, "verify", round=state["round"], changes=changes, disputed=disputed, notes=ver.notes)}
+        out = apply_verification(state["extraction"], ver, score_for(state), thr)
+        return {"extraction": out["extraction"], "feedback": out["feedback"], "disputed": out["disputed"],
+                "log": log(state, "verify", round=state["round"], disputed=out["disputed"], changes=out["log"], notes=ver.notes)}
 
     def route_after_verify(state: PaperState):
         if state.get("disputed") and state["round"] < max_rounds:
@@ -121,11 +99,11 @@ def build_graph(cfg: dict | None = None, llm=None, db: OntologyDB | None = None,
         return "map_terms"
 
     def map_terms(state: PaperState):
+        for f, vals in state["extraction"].items():
+            for v in vals:
+                v["canonical"] = canonical(f, v["value"], db)
         m = map_paper(state["extraction"], db, curated, cfg, llm)
-        items = [{"kind": "disputed_field", "field": f, "values": [v["value"] for v in state["extraction"].get(f, [])]}
-                 for f in state.get("disputed", [])]
-        items += [{"kind": "unmapped_term", "element": el, "term": t, "note": r["note"]}
-                  for el, d in m.items() for t, r in d.items() if r["status"] != "mapped"]
+        items = review_items(state["extraction"], state.get("disputed", []), m)
         return {"mappings": m, "review_items": items, "log": log(state, "map_terms", unmapped=sum(i["kind"] == "unmapped_term" for i in items))}
 
     def review_gate(state: PaperState):
@@ -141,6 +119,7 @@ def build_graph(cfg: dict | None = None, llm=None, db: OntologyDB | None = None,
         out_dir = resolve(cfg, cfg["pipeline"]["results_dir"] + "/x").parent
         rec = {k: state.get(k) for k in ("paper_id", "title", "pdf_path", "study_type", "extraction", "mappings",
                                          "review_items", "review_decision", "status", "methods_found", "log")}
+        rec["provenance"] = run_info(cfg, mode="live")
         dec = state.get("review_decision")
         if isinstance(dec, dict) and dec.get("fields"):
             for f, vals in dec["fields"].items():

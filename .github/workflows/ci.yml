@@ -1,0 +1,29 @@
+name: tests and replay
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install pinned dependencies
+        run: |
+          pip install -r requirements.lock
+          pip install -e . --no-deps
+      - name: Build the ontology database from the bundled, checksummed releases
+        run: scms build-ontology-db --offline
+      - name: Unit and reproducibility tests
+        run: python -m pytest
+      - name: Replay the 119-paper test run and compare with docs/test_scores.csv
+        run: scms replay

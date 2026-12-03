@@ -1782,7 +1782,16 @@
     "match": "exact"
    }
   ],
-  "Other": []
+  "Other": [],
+  "Dataset": [
+   {
+    "ontology": "schema.org",
+    "id": "schema:Dataset",
+    "label": "Dataset",
+    "link": "https://schema.org/Dataset",
+    "match": "exact"
+   }
+  ]
  },
  "instrument_class": {
   "PTR-MS": [
@@ -1903,483 +1912,920 @@
    "regex": "PurpleAir|Purple Air",
    "type": "Low-cost optical particle sensor",
    "manufacturer": "PurpleAir Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Plantower PMS series",
    "regex": "Plantower|PMS\\s?[1357]003|PMSA003",
    "type": "Low-cost optical particle sensor",
    "manufacturer": "Plantower",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Sensirion SPS30",
    "regex": "SPS30",
    "type": "Low-cost optical particle sensor",
    "manufacturer": "Sensirion",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Alphasense sensors (OPC-N2/N3, electrochemical)",
    "regex": "Alphasense|OPC-N[23]",
    "type": "Optical particle counter / electrochemical gas sensor",
    "manufacturer": "Alphasense",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Dylos DC1100/DC1700",
    "regex": "Dylos|DC\\s?1[17]00",
    "type": "Low-cost laser particle counter",
    "manufacturer": "Dylos Corp.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "AirBeam",
    "regex": "AirBeam",
    "type": "Low-cost personal particle sensor",
    "manufacturer": "HabitatMap",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Atmotube",
    "regex": "Atmotube",
    "type": "Wearable air quality monitor",
    "manufacturer": "Atmotech",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "AQMesh",
    "regex": "AQMesh",
    "type": "Multi-pollutant sensor node",
    "manufacturer": "Environmental Instruments Ltd",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Clarity Node",
    "regex": "Clarity Node|Clarity Movement",
    "type": "Multi-pollutant sensor node",
    "manufacturer": "Clarity Movement Co.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Aeroqual",
    "regex": "Aeroqual",
    "type": "Gas/particle monitor",
    "manufacturer": "Aeroqual Ltd",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "AirU",
    "regex": "\\bAirU\\b",
    "type": "Low-cost particle sensor",
    "manufacturer": "University of Utah",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Foobot",
    "regex": "Foobot",
    "type": "Indoor air quality monitor",
    "manufacturer": "Airoxlab",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Awair",
    "regex": "\\bAwair\\b",
    "type": "Indoor air quality monitor",
    "manufacturer": "Awair Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "AS-LUNG",
    "regex": "AS-LUNG",
    "type": "Low-cost particle sensor",
    "manufacturer": "Academia Sinica",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "GRIMM aerosol spectrometer",
    "regex": "GRIMM|EDM[- ]?180",
    "type": "Optical aerosol spectrometer (reference)",
    "manufacturer": "GRIMM Aerosol Technik",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "MicroPEM",
    "regex": "MicroPEM|microPEM",
    "type": "Personal particle exposure monitor",
    "manufacturer": "RTI International",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "UPAS",
    "regex": "\\bUPAS\\b|Ultrasonic Personal A\\w+ Sampler",
    "type": "Personal gravimetric air sampler",
    "manufacturer": "Access Sensor Technologies",
-   "sosa_role": "Sampler"
+   "sosa_role": "Sampler",
+   "granularity": "specific"
   },
   {
    "name": "PATS+",
    "regex": "PATS\\+|Particle and Temperature Sensor",
    "type": "Household particle and temperature sensor",
    "manufacturer": "Berkeley Air Monitoring Group",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Aethalometer (microAeth AE51/MA200, AE16/AE33)",
    "regex": "AE51|AE-51|microAeth|MA200|MA350|MA300|AE33|AE-16|[Aa]ethalometer",
    "type": "Black carbon monitor",
    "manufacturer": "AethLabs / Magee Scientific",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "TSI DustTrak",
    "regex": "DustTrak|Dust Trak|DustTRAK",
    "type": "Photometric aerosol monitor",
    "manufacturer": "TSI Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "TSI SidePak",
    "regex": "SidePak|Side Pak",
    "type": "Personal photometric aerosol monitor",
    "manufacturer": "TSI Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "TSI P-Trak",
    "regex": "P-Trak|PTrak|P-TRAK",
    "type": "Ultrafine particle counter",
    "manufacturer": "TSI Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Condensation particle counter (CPC)",
    "regex": "condensation particle counter|\\bCPC\\b",
    "type": "Condensation particle counter",
    "manufacturer": "TSI Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Scanning mobility particle sizer (SMPS)",
    "regex": "\\bSMPS\\b|scanning mobility particle",
    "type": "Particle size spectrometer",
    "manufacturer": "TSI Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Optical / aerodynamic particle sizer (OPS/APS)",
    "regex": "[Oo]ptical [Pp]article [Ss]i[zs]e|Aerodynamic Particle Sizer|OPS 3330|Model 3330|APS 3321|model 3321",
    "type": "Particle size spectrometer",
    "manufacturer": "TSI Inc.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "ELPI",
    "regex": "\\bELPI\\b",
    "type": "Electrical low pressure impactor",
    "manufacturer": "Dekati",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "DiSCmini",
    "regex": "DiSCmini",
    "type": "Personal ultrafine particle monitor",
    "manufacturer": "Testo",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Partector",
    "regex": "Partector",
    "type": "Personal nanoparticle monitor",
    "manufacturer": "naneos",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "NanoTracer",
    "regex": "NanoTracer",
    "type": "Personal nanoparticle monitor",
    "manufacturer": "Philips",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Personal UFP monitor (PUFP C200)",
    "regex": "PUFP",
    "type": "Personal ultrafine particle monitor",
    "manufacturer": "EnMont LLC",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "personalDataRAM (pDR)",
    "regex": "pDR[- ]?1\\d00|DataRAM",
    "type": "Personal nephelometer",
    "manufacturer": "Thermo Fisher Scientific",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "MiniVol TAS",
    "regex": "MiniVol|Mini[- ]Vol",
    "type": "Portable gravimetric air sampler",
    "manufacturer": "Airmetrics",
-   "sosa_role": "Sampler"
+   "sosa_role": "Sampler",
+   "granularity": "specific"
   },
   {
    "name": "Harvard impactor / PEM",
    "regex": "Harvard impactor|Personal Environmental Monitor|\\bHPEM\\b",
    "type": "Gravimetric impactor sampler",
    "manufacturer": "SKC / Harvard",
-   "sosa_role": "Sampler"
+   "sosa_role": "Sampler",
+   "granularity": "specific"
   },
   {
    "name": "Sioutas cascade impactor",
    "regex": "Sioutas",
    "type": "Personal cascade impactor",
    "manufacturer": "SKC Inc.",
-   "sosa_role": "Sampler"
+   "sosa_role": "Sampler",
+   "granularity": "specific"
   },
   {
    "name": "Personal sampling pump (SKC, Gilian)",
    "regex": "\\bSKC\\b|Gilian",
    "type": "Personal sampling pump",
    "manufacturer": "SKC Inc. / Sensidyne",
-   "sosa_role": "Sampler"
+   "sosa_role": "Sampler",
+   "granularity": "specific"
   },
   {
    "name": "BAM-1020 (beta attenuation monitor)",
    "regex": "BAM[- ]?10[12]0|[Bb]eta [Aa]ttenuation",
    "type": "Beta attenuation monitor",
    "manufacturer": "Met One Instruments",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "TEOM",
    "regex": "\\bTEOM\\b|tapered element",
    "type": "Tapered element oscillating microbalance",
    "manufacturer": "Thermo Fisher Scientific",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Regulatory monitoring stations (e.g., EPA AQS)",
    "regex": "Air Quality System|\\bAQS\\b|regulatory monitor|monitoring stations?|monitoring sites?|fixed[- ]site monitor",
    "type": "Regulatory air monitoring station",
    "manufacturer": "",
-   "sosa_role": "Platform"
+   "sosa_role": "Platform",
+   "granularity": "specific"
   },
   {
    "name": "Ogawa passive sampler",
    "regex": "Ogawa",
    "type": "Passive diffusion sampler",
    "manufacturer": "Ogawa & Co.",
-   "sosa_role": "Sampler"
+   "sosa_role": "Sampler",
+   "granularity": "specific"
   },
   {
    "name": "Passive diffusion sampler",
    "regex": "passive (diffusion )?(sampler|tube|badge)|diffusion tube|Radiello",
    "type": "Passive diffusion sampler",
    "manufacturer": "",
-   "sosa_role": "Sampler"
+   "sosa_role": "Sampler",
+   "granularity": "specific"
   },
   {
    "name": "Lascar EL-USB-CO logger",
    "regex": "Lascar|EL-USB",
    "type": "CO / temperature data logger",
    "manufacturer": "Lascar Electronics",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "CO dosimeter (MSA, Bedfont)",
    "regex": "MSA Safety|Bedfont|CO dosimeter",
    "type": "Electrochemical CO monitor",
    "manufacturer": "MSA Safety / Bedfont",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "HOBO data logger",
    "regex": "\\bHOBO\\b",
    "type": "Temperature/RH/CO2 data logger",
    "manufacturer": "Onset Computer Corp.",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "iButton",
    "regex": "iButton",
    "type": "Temperature/RH data logger",
    "manufacturer": "Maxim Integrated",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Kestrel weather meter",
    "regex": "Kestrel",
    "type": "Portable weather / heat stress meter",
    "manufacturer": "Kestrel Instruments",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "WBGT / heat stress meter",
    "regex": "QUESTemp|WBGT meter|heat stress monitor",
    "type": "Heat stress meter",
    "manufacturer": "",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Testo instrument",
    "regex": "\\bTesto\\b",
    "type": "Indoor climate / CO2 meter",
    "manufacturer": "Testo SE",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "NDIR CO2 sensor (Telaire, SenseAir, LI-COR)",
    "regex": "Telaire|SenseAir|NDIR|LI-COR",
    "type": "NDIR CO2 sensor",
    "manufacturer": "",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "PTR-MS",
    "regex": "PTR-MS|PTR-ToF|proton transfer reaction",
    "type": "Proton transfer reaction mass spectrometer",
    "manufacturer": "IONICON",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "GC-MS / high-resolution MS",
    "regex": "GC[-/]MS|gas chromatography|high resolution mass spectrometry|HRMS",
    "type": "Chromatography–mass spectrometry (lab analysis)",
    "manufacturer": "",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "OC/EC carbon analyzer (Sunset, DRI)",
    "regex": "Sunset Lab|Sunset Instruments|EC Aerosol Analyzer|ECOC|OC/EC Carbon Analyzer",
    "type": "Thermal-optical carbon analyzer (lab)",
    "manufacturer": "Sunset Laboratory / DRI",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Reflectometer / transmissometer (BC)",
    "regex": "[Rr]eflectometer|[Tt]ransmissometer|SootScan",
    "type": "Optical filter analysis for black carbon",
    "manufacturer": "Diffusion Systems / Magee Scientific",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "ActiGraph accelerometer",
    "regex": "ActiGraph|Actigraph|GT3X",
    "type": "Accelerometer",
    "manufacturer": "ActiGraph LLC",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "GENEActiv / Axivity accelerometer",
    "regex": "GENEActiv|Axivity",
    "type": "Accelerometer",
    "manufacturer": "Activinsights / Axivity",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "GPS logger",
    "regex": "GPS (logger|device|unit|receiver|tracker)|Qstarz|Garmin|Suunto",
    "type": "GPS logger",
    "manufacturer": "",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Smartphone",
    "regex": "[Ss]martphone|mobile phone app",
    "type": "Smartphone",
    "manufacturer": "",
-   "sosa_role": "Platform"
+   "sosa_role": "Platform",
+   "granularity": "specific"
   },
   {
    "name": "Bluetooth Low Energy beacons",
    "regex": "Bluetooth|\\bBLE\\b|[Bb]eacons?",
    "type": "Indoor localization beacon",
    "manufacturer": "",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Sound level meter / noise dosimeter",
    "regex": "sound level meter|noise dosimeter|Larson[- ]Davis|Svantek|Cirrus",
    "type": "Sound level meter",
    "manufacturer": "",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "RF-EMF exposimeter",
    "regex": "exposimeter|ExpoM|EME Spy",
    "type": "RF-EMF exposimeter",
    "manufacturer": "",
-   "sosa_role": "Sensor"
+   "sosa_role": "Sensor",
+   "granularity": "specific"
   },
   {
    "name": "Satellite AOD (MODIS/MAIAC/VIIRS)",
    "regex": "MODIS|MAIAC|VIIRS|MISR|aerosol optical depth|\\bAOD\\b",
    "type": "Satellite remote sensing",
    "manufacturer": "NASA",
-   "sosa_role": "Platform"
+   "sosa_role": "Platform",
+   "granularity": "specific"
   },
   {
    "name": "Satellite NO2 (TROPOMI/OMI)",
    "regex": "TROPOMI|Sentinel-5P|\\bOMI\\b",
    "type": "Satellite remote sensing",
    "manufacturer": "ESA / NASA",
-   "sosa_role": "Platform"
+   "sosa_role": "Platform",
+   "granularity": "specific"
   },
   {
    "name": "Landsat / Sentinel-2 imagery",
    "regex": "Landsat|Sentinel-2",
    "type": "Satellite remote sensing",
    "manufacturer": "USGS / ESA",
-   "sosa_role": "Platform"
+   "sosa_role": "Platform",
+   "granularity": "specific"
   },
   {
    "name": "Chemical transport model (CMAQ/WRF-Chem/GEOS-Chem)",
    "regex": "\\bCMAQ\\b|WRF-Chem|GEOS-Chem|chemical transport model|CAMx",
    "type": "Air quality model",
    "manufacturer": "",
-   "sosa_role": "Procedure"
+   "sosa_role": "Procedure",
+   "granularity": "specific"
   },
   {
    "name": "Land use regression model",
    "regex": "[Ll]and[- ]use regression|\\bLUR\\b",
    "type": "Exposure model",
    "manufacturer": "",
-   "sosa_role": "Procedure"
+   "sosa_role": "Procedure",
+   "granularity": "specific"
   },
   {
    "name": "Machine-learning exposure model",
    "regex": "random forest|[Mm]achine learning|XGBoost|neural network|ensemble model",
    "type": "Exposure model",
    "manufacturer": "",
-   "sosa_role": "Procedure"
+   "sosa_role": "Procedure",
+   "granularity": "specific"
   },
   {
    "name": "Gridded meteorology (ERA5/PRISM/Daymet/gridMET/NLDAS)",
    "regex": "ERA5|ERA-Interim|PRISM|Daymet|gridMET|NLDAS|MERRA",
    "type": "Gridded climate data",
    "manufacturer": "",
-   "sosa_role": "Procedure"
+   "sosa_role": "Procedure",
+   "granularity": "specific"
   },
   {
    "name": "Weather stations (NOAA etc.)",
    "regex": "NOAA|weather stations?|meteorological stations?",
    "type": "Meteorological station",
    "manufacturer": "",
-   "sosa_role": "Platform"
+   "sosa_role": "Platform",
+   "granularity": "specific"
   },
   {
    "name": "Air purifier / HEPA filter (intervention)",
    "regex": "HEPA|air purifier|air cleaner|Corsi-Rosenthal|portable air (filter|clean)",
    "type": "Air filtration device (intervention, not a sensor)",
    "manufacturer": "",
-   "sosa_role": "Other"
+   "sosa_role": "Other",
+   "granularity": "specific"
   },
   {
    "name": "Robot platform",
    "regex": "\\b[Rr]obot",
    "type": "Mobile robotic sensing platform",
    "manufacturer": "",
-   "sosa_role": "Platform"
+   "sosa_role": "Platform",
+   "granularity": "specific"
+  },
+  {
+   "name": "Reference gas analyzer (chemiluminescence / CAPS / FID)",
+   "regex": "(?i:chemiluminescen|cavity-attenuated|THC analyzer|Thermo Scientific \\d+i)|\\bCAPS\\b",
+   "type": "Reference gas analyzer",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "specific"
+  },
+  {
+   "name": "Met One optical particle counter / neighborhood monitor",
+   "regex": "(?i:Met[- ]One (804|HHPC)|Neighborhood Particulate Monitor|E-Sampler)",
+   "type": "Optical particle counter",
+   "manufacturer": "Met One Instruments",
+   "sosa_role": "Sensor",
+   "granularity": "specific"
+  },
+  {
+   "name": "Met One E-BAM",
+   "regex": "(?i:e-BAM)",
+   "type": "Beta attenuation monitor",
+   "manufacturer": "Met One Instruments",
+   "sosa_role": "Sensor",
+   "granularity": "specific"
+  },
+  {
+   "name": "RAMP multi-pollutant monitor",
+   "regex": "(?i:Real-time Affordable Multi-Pollutant)|\\bRAMP\\b",
+   "type": "Low-cost multi-pollutant monitor",
+   "manufacturer": "SENSIT / Carnegie Mellon",
+   "sosa_role": "Sensor",
+   "granularity": "specific"
+  },
+  {
+   "name": "Personal ozone monitor (2B Technologies POM)",
+   "regex": "(?i:Personal Ozone Monitor|2B Technologies)",
+   "type": "Personal ozone monitor",
+   "manufacturer": "2B Technologies",
+   "sosa_role": "Sensor",
+   "granularity": "specific"
+  },
+  {
+   "name": "Photoionization VOC monitor (Ion Science CUB)",
+   "regex": "(?i:Ion Science|CUB VOC)",
+   "type": "PID VOC monitor",
+   "manufacturer": "Ion Science",
+   "sosa_role": "Sensor",
+   "granularity": "specific"
+  },
+  {
+   "name": "Partisol sequential air sampler",
+   "regex": "(?i:Partisol)",
+   "type": "Filter-based air sampler",
+   "manufacturer": "Thermo Fisher Scientific",
+   "sosa_role": "Sampler",
+   "granularity": "specific"
+  },
+  {
+   "name": "Canister sampling (EPA TO-15)",
+   "regex": "(?i:TO-15|stainless steel canister)",
+   "type": "Whole-air canister sampler",
+   "manufacturer": "",
+   "sosa_role": "Sampler",
+   "granularity": "specific"
+  },
+  {
+   "name": "Satellite-derived PM2.5 product (ACAG / van Donkelaar)",
+   "regex": "(?i:van Donkelaar|Atmospheric Composition Analysis Group)|\\bACAG\\b",
+   "type": "Satellite data-fusion product",
+   "manufacturer": "Washington University / Dalhousie",
+   "sosa_role": "Procedure",
+   "granularity": "specific"
+  },
+  {
+   "name": "ChinaHighAirPollutants (CHAP)",
+   "regex": "(?i:ChinaHighAirPollutants)|\\bCHAP\\b",
+   "type": "Satellite data-fusion product",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "specific"
+  },
+  {
+   "name": "NASA FIRMS fire product",
+   "regex": "(?i:Fire Information for Resource Management)|FIRMS",
+   "type": "Satellite fire product",
+   "manufacturer": "NASA",
+   "sosa_role": "Platform",
+   "granularity": "specific"
+  },
+  {
+   "name": "NOAA Hazard Mapping System smoke plumes",
+   "regex": "(?i:Hazard Mapping System)",
+   "type": "Satellite smoke product",
+   "manufacturer": "NOAA NESDIS",
+   "sosa_role": "Platform",
+   "granularity": "specific"
+  },
+  {
+   "name": "EPA Chemical Speciation Network (CSN)",
+   "regex": "(?i:Chemical Speciation Network)|\\bCSN\\b",
+   "type": "Speciation network",
+   "manufacturer": "US EPA",
+   "sosa_role": "Platform",
+   "granularity": "specific"
+  },
+  {
+   "name": "IMPROVE network",
+   "regex": "(?i:Interagency Monitoring of Protected Visual)|IMPROVE",
+   "type": "Speciation network",
+   "manufacturer": "National Park Service",
+   "sosa_role": "Platform",
+   "granularity": "specific"
+  },
+  {
+   "name": "Harvard Impactor",
+   "regex": "(?i:Harvard Impactor)",
+   "type": "Impactor sampler",
+   "manufacturer": "",
+   "sosa_role": "Sampler",
+   "granularity": "specific"
+  },
+  {
+   "name": "Sensirion SHT31",
+   "regex": "(?i:Sensirion SHT)",
+   "type": "Temperature/RH sensor",
+   "manufacturer": "Sensirion",
+   "sosa_role": "Sensor",
+   "granularity": "specific"
+  },
+  {
+   "name": "Building simulation model (CONTAM, EnergyPlus)",
+   "regex": "(?i:CONTAM|EnergyPlus)",
+   "type": "Building airflow/energy model",
+   "manufacturer": "NIST / US DOE",
+   "sosa_role": "Procedure",
+   "granularity": "specific"
+  },
+  {
+   "name": "Aclima mobile monitoring platform",
+   "regex": "(?i:Aclima)",
+   "type": "Mobile monitoring platform",
+   "manufacturer": "Aclima",
+   "sosa_role": "Platform",
+   "granularity": "specific"
+  },
+  {
+   "name": "OpenStreetMap",
+   "regex": "(?i:OpenStreetMap)|\\bOSM\\b",
+   "type": "Geospatial dataset",
+   "manufacturer": "OpenStreetMap",
+   "sosa_role": "Dataset",
+   "granularity": "specific"
+  },
+  {
+   "name": "Weather station / meteorological record (other)",
+   "regex": "(?i:Automated Surface Observing|airport.{0,40}(weather|meteorolog|temperature)|weather records|Climate Data Center|Climate Reference Network|centrali[sz]ed monitor at .{0,40}airport|Bureau of Meteorology|Meteorological (Department|Administration)|meteorological (mast|sites)|met stations|Water and Climate Center|typical meteorological year)|\\bASOS\\b|\\bNCDC\\b|\\bUSCRN\\b|TMY2",
+   "type": "Meteorological station",
+   "manufacturer": "",
+   "sosa_role": "Platform",
+   "granularity": "category"
+  },
+  {
+   "name": "Regulatory monitoring network (other)",
+   "regex": "(?i:AirData|AirNow|monitoring network|air quality network|Texas Air Monitoring|PADEP|Pollution Control Department|Madrid Air Quality|Washoe County|embassy .*monitor|urban background station|regulatory agency|ambient PM2\\.5 monitor|SEARCH network|monitoring networks|Air quality monitors|PM2\\.5 stations|Department of Environmental Protection|Roving Air Monitoring|RadNet)|\\bFRM\\b|\\bFEM\\b|RAMA|SIMAT",
+   "type": "Regulatory air monitoring station",
+   "manufacturer": "",
+   "sosa_role": "Platform",
+   "granularity": "category"
+  },
+  {
+   "name": "Gridded meteorology / reanalysis (other)",
+   "regex": "(?i:Regional Reanalysis|European Centre for Medium|gridded (daily )?(maximum )?(temperature|meteorology)|temperature analyses|Abatzoglou)|\\bNARR\\b|ECMWF",
+   "type": "Gridded climate data",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
+  },
+  {
+   "name": "Satellite remote sensing (other)",
+   "regex": "(?i:Ocean and Meteorological Satellite|GIOVANNI|Goddard Space Flight|satellite land surface temperature|Shuttle Radar Topography)|\\bCOMS\\b",
+   "type": "Satellite remote sensing",
+   "manufacturer": "NASA",
+   "sosa_role": "Platform",
+   "granularity": "category"
+  },
+  {
+   "name": "Acoustic monitoring (other)",
+   "regex": "(?i:dosimeter|microphone|noise sensor|acoustic monitoring|audio recorder|Natural Sounds)",
+   "type": "Sound level meter",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Mobility particle sizer (other)",
+   "regex": "(?i:mobility (particle )?size spectrometer)|\\bMPSS\\b|\\bDMS\\b",
+   "type": "Particle size spectrometer",
+   "manufacturer": "TSI Inc.",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Smartphone-based measurement (other)",
+   "regex": "(?i:Qualipoc|android)",
+   "type": "Smartphone",
+   "manufacturer": "",
+   "sosa_role": "Platform",
+   "granularity": "category"
+  },
+  {
+   "name": "Heat stress monitor (other)",
+   "regex": "(?i:WBGT|QuesTemp)",
+   "type": "Heat stress meter",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "PATS family (other)",
+   "regex": "(?i:PATS)",
+   "type": "Household particle and temperature sensor",
+   "manufacturer": "Berkeley Air Monitoring Group",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "GPS (unspecified)",
+   "regex": "(?i:GPS)",
+   "type": "GPS logger",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Machine-learning exposure model (other)",
+   "regex": "(?i:random forest)",
+   "type": "Exposure model",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
+  },
+  {
+   "name": "Carbon analyzer (other)",
+   "regex": "(?i:thermal-optical)",
+   "type": "Thermal-optical carbon analyzer (lab)",
+   "manufacturer": "Sunset Laboratory / DRI",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Optical absorption (other)",
+   "regex": "(?i:optical transmittance|integrating sphere)",
+   "type": "Optical filter analysis for black carbon",
+   "manufacturer": "Diffusion Systems / Magee Scientific",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Laboratory chemical analysis (XRF, ICP-MS, PIXE, SEM, spectrophotometry)",
+   "regex": "(?i:X-ray fluorescence|Particle-Induced X-ray|ICP-MS|spectrophotometer|electron microscope)|\\bXRF\\b|EDXRF|\\bPIXE\\b|\\bSEM\\b",
+   "type": "Laboratory analysis",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Filter / pump air sampler (other)",
+   "regex": "(?i:cyclone inlet|pesticide sampler|air monitor with pump|pump system)|\\bURG\\b",
+   "type": "Filter-based air sampler",
+   "manufacturer": "",
+   "sosa_role": "Sampler",
+   "granularity": "category"
+  },
+  {
+   "name": "Radiation detector (gamma / neutron)",
+   "regex": "(?i:NaI\\(Tl\\)|scintillation|gamma detector|neutron monitor)",
+   "type": "Radiation detector",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Dispersion model (CALINE, HYSPLIT/HyADS, AERMOD, Airviro)",
+   "regex": "(?i:dispersion model|Airviro|Gaussian)|CALINE|AERMOD|HYSPLIT|HyADS",
+   "type": "Dispersion model",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
+  },
+  {
+   "name": "Noise model / map",
+   "regex": "(?i:Noisemap|Traffic Noise Model|Transportation Noise Map|Instrumentation for Noise Assessments)|\\bTNM\\b|NTNM",
+   "type": "Noise model",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
+  },
+  {
+   "name": "Mobile monitoring platform (other)",
+   "regex": "(?i:mobile van|Street View vehicles)|mRAPiD",
+   "type": "Mobile monitoring platform",
+   "manufacturer": "",
+   "sosa_role": "Platform",
+   "granularity": "category"
+  },
+  {
+   "name": "Statistical / spatiotemporal exposure model",
+   "regex": "(?i:spatio-?temporal .{0,40}model|mixed-effects regression|kriging|inverse distance|data-fusion|downscaler|regression model|Center for Air, Climate, and Energy Solutions|stochastic .{0,40}model|temperature (exposure )?model|infiltration (efficiency )?model|box model|agent-based|MicroTrac|cosmic ray|CRII model|PM2\\.5 model|PM2\\.5 prediction model)|\\bGAM\\b|\\bIDWE?\\b|\\bGWR\\b|\\bIEG\\b|CACES|STHAM|LBNL",
+   "type": "Exposure model",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
+  },
+  {
+   "name": "Chemical fate / exposure estimation model",
+   "regex": "(?i:EPISuite|ConsExpo|Harner|receptor model|positive matrix factorization)|OPERA \\d|EFAST",
+   "type": "Chemical estimation model",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
+  },
+  {
+   "name": "Low-cost environmental sensor (other)",
+   "regex": "(?i:Sharp GP2Y|AM2302|Bosch .{0,40}sensor|Nemoto|low-cost sensor network|Geocene|GeoAir|personal air quality monitor|custom .{0,40}sensor|UV light sensor|^temperature sensor$|air velocity sensor|current-voltage logger|passive formaldehyde sensor)|\\bPAM\\b",
+   "type": "Low-cost sensor",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Personal monitor (unspecified)",
+   "regex": "(?i:personal PM2\\.5 monitor|Micro-environmental Automated Particle Sampler)",
+   "type": "Personal monitor",
+   "manufacturer": "",
+   "sosa_role": "Sensor",
+   "granularity": "category"
+  },
+  {
+   "name": "Geospatial ancillary dataset (land cover, roads, census, elevation)",
+   "regex": "(?i:land cover|land-use (database|inventory)|LiDAR|MasterMap|road(way)? network|TIGER|census|Feature Class Code|Dynamap|Planimetric|Digital Terrain|elevation|Open Buildings|Point of Interest|Highway Performance|vehicle miles)|NLCD|\\bLGN\\b|NLSMC|\\bDTM\\b|\\bPOI\\b|MOTC",
+   "type": "Geospatial dataset",
+   "manufacturer": "",
+   "sosa_role": "Dataset",
+   "granularity": "category"
+  },
+  {
+   "name": "Emissions / screening dataset (NEI, CEMS, EJScreen)",
+   "regex": "(?i:Emissions Inventory|Air Markets Program|continuous emissions monitoring|EJScreen)|\\bNEI\\b",
+   "type": "Emissions or screening dataset",
+   "manufacturer": "US EPA",
+   "sosa_role": "Dataset",
+   "granularity": "category"
+  },
+  {
+   "name": "Questionnaire / survey",
+   "regex": "(?i:questionnaire|\\bsurvey\\b)",
+   "type": "Questionnaire",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
+  },
+  {
+   "name": "Study-specific monitoring campaign data",
+   "regex": "(?i:supplementary monitoring data|field sampling campaign|Supersite)",
+   "type": "Study monitoring campaign",
+   "manufacturer": "",
+   "sosa_role": "Procedure",
+   "granularity": "category"
   }
  ]
 }

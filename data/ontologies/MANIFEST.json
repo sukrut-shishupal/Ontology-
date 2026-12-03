@@ -1,0 +1,59 @@
+{
+ "about": "Pinned ontology releases bundled with the repository. `scms build-ontology-db` verifies these hashes so every build indexes exactly the same terms.",
+ "files": [
+  {
+   "name": "QUDT-quantitykinds",
+   "file": "VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl",
+   "sha256": "1e668e84f3ccc455277ad34f6793bedaf2cecd3db025dc309bba9dbfed8b9843",
+   "bytes": 1266297,
+   "data_version": "qudt-public-repo main branch snapshot (retrieved 2026-12-01)",
+   "source_url": "https://raw.githubusercontent.com/qudt/qudt-public-repo/main/src/main/rdf/vocab/quantitykinds/VOCAB_QUDT-QUANTITY-KINDS-ALL.ttl",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "QUDT-units",
+   "file": "VOCAB_QUDT-UNITS-ALL.ttl",
+   "sha256": "5f653c8a871253ef712ddea6d6212d6553304bc4465ddebd71d8c35e4676f245",
+   "bytes": 3160725,
+   "data_version": "qudt-public-repo main branch snapshot (retrieved 2026-12-01)",
+   "source_url": "https://raw.githubusercontent.com/qudt/qudt-public-repo/main/src/main/rdf/vocab/unit/VOCAB_QUDT-UNITS-ALL.ttl",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "ECTO",
+   "file": "ecto.obo",
+   "sha256": "9f350641cc998fde5d8618fa9f34e896d1271ad1144e3f81da4d95dba3308ab6",
+   "bytes": 8219174,
+   "data_version": "releases/2026-07-28",
+   "source_url": "https://raw.githubusercontent.com/EnvironmentOntology/environmental-exposure-ontology/master/ecto.obo",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "ENVO",
+   "file": "envo.obo",
+   "sha256": "3b10403c67f51eac849623bc96de757744a3bf29815b3341d0cd1a0f547f4932",
+   "bytes": 3015236,
+   "data_version": "releases/2026-10-23",
+   "source_url": "https://raw.githubusercontent.com/EnvironmentOntology/envo/master/envo.obo",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "OBI",
+   "file": "obi.obo",
+   "sha256": "d2bc5f8176c8bdc09debc77e4a10f9c19e1f08d6cec2599cb690b11615a6c2f6",
+   "bytes": 1651964,
+   "data_version": "2026-11-03",
+   "source_url": "https://raw.githubusercontent.com/obi-ontology/obi/master/views/obi.obo",
+   "retrieved": "2026-12-01"
+  },
+  {
+   "name": "UO",
+   "file": "uo.obo",
+   "sha256": "ade7be5a515551d3d653bda8ad256563df322e83c96b41da4f848e8a470c2846",
+   "bytes": 124858,
+   "data_version": "releases/2026-10-12",
+   "source_url": "https://raw.githubusercontent.com/bio-ontology-research-group/unit-ontology/master/uo.obo",
+   "retrieved": "2026-12-01"
+  }
+ ]
+}
